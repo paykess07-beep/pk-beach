@@ -1,0 +1,1631 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>PK Beach</title>
+<meta name="claude:search" content="An app-style website for PK Beach, a Hamptons beach chair setup service. Guests log in or sign up first, then browse Home, Beaches, Pricing and FAQ tabs, reserve chairs step by step and see their trips. Clean white design, blue logo, elegant serif headings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: all-white beach club concierge. One question per screen, big display question, black selections, logo blue only on the logo. */
+:root{
+  --logomask:url(data:image/png;base64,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);
+  --bg:#FFFFFF; --surface:#FFFFFF; --ink:#151515; --muted:#737373; --line:#E8E8E8;
+  --soft:#F6F6F5; --accent:#151515; --accent-ink:#FFFFFF; --logo:#21408E; --sun:#B8913F; --danger:#B3382E;
+  --display:"Italiana", "Didot", "Bodoni 72", Georgia, serif;
+  --body:"Jost", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --mono:"DM Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --r:16px; color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;letter-spacing:.01em}
+.label{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}
+
+/* Logo */
+.logo{display:block;aspect-ratio:720/544;max-width:100%;background:var(--logo);
+  -webkit-mask:var(--logomask) center/contain no-repeat;mask:var(--logomask) center/contain no-repeat}
+.logo.lg{width:200px;margin:0 auto}
+.logo.sm{width:56px}
+.logo.md{width:110px;margin-bottom:12px}
+
+/* Intro */
+#intro{position:fixed;inset:0;z-index:50;background:var(--bg);display:grid;place-items:center;transition:opacity .6s ease,visibility .6s}
+#intro.done{opacity:0;visibility:hidden}
+#intro .stage{position:relative;width:min(70vw,420px);aspect-ratio:720/544}
+#intro .half{position:absolute;inset:0;width:100%}
+#intro .l{clip-path:inset(0 48% 0 0);animation:flyL 1.1s cubic-bezier(.2,.8,.2,1) .15s both}
+#intro .r{clip-path:inset(0 0 0 52%);animation:flyR 1.1s cubic-bezier(.2,.8,.2,1) .15s both}
+#intro .tag{position:absolute;left:0;right:0;bottom:-44px;text-align:center;animation:fadeUp .7s ease 1.2s both}
+@keyframes flyL{from{transform:translateX(-110vw) rotate(-6deg)}to{transform:none}}
+@keyframes flyR{from{transform:translateX(110vw) rotate(6deg)}to{transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Buttons & fields */
+.btn{border:0;border-radius:999px;padding:14px 26px;font-weight:500;letter-spacing:.03em;background:var(--accent);color:var(--accent-ink);transition:transform .15s,opacity .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:disabled{opacity:.3;transform:none;cursor:not-allowed}
+.btn.ghost{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.btn.small{padding:8px 16px;font-size:14px}
+.linkbtn{border:0;background:none;color:var(--ink);padding:0;text-decoration:underline;text-underline-offset:3px}
+.field{display:grid;gap:6px}
+.field input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.field input:focus{outline:none;border-color:var(--ink)}
+.err{color:var(--danger);font-size:14px;min-height:1.2em}
+
+/* Auth */
+#auth{min-height:100vh;display:grid;place-items:center;padding:32px 16px}
+.auth-card{width:100%;max-width:400px;display:grid;gap:20px}
+.auth-card small{display:block;text-align:center;font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+.seg{display:grid;grid-template-columns:1fr 1fr 1.4fr;border-bottom:1px solid var(--line)}
+.seg button{border:0;background:none;padding:12px;font-weight:500;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px}
+.seg button[aria-pressed="true"]{color:var(--ink);border-color:var(--ink)}
+
+/* Shell */
+#app{min-height:100vh;padding-bottom:90px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top-in{max-width:1000px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:18px}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs button{border:0;background:none;padding:8px 14px;color:var(--muted);font-weight:500;border-bottom:1.5px solid transparent}
+.tabs button[aria-current="page"]{color:var(--ink);border-color:var(--ink)}
+.avatar{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-weight:500;font-size:13px;background:var(--bg);flex:0 0 auto}
+.bottom-tabs{display:none}
+.tagline{color:var(--ink);letter-spacing:.24em;padding-left:18px;border-left:1px solid var(--line)}
+main{max-width:1000px;margin:0 auto;padding:28px 16px 40px}
+
+/* Wizard */
+.wiz{max-width:720px;margin:0 auto}
+.wiz-top{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.back{border:1px solid var(--line);background:var(--bg);height:40px;padding:0 16px 0 12px;border-radius:999px;font-weight:500;flex:0 0 auto;display:inline-flex;align-items:center;gap:6px}
+.back:hover{border-color:var(--ink)}
+.stepnav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+.stepnav button{border:0;background:none;padding:2px 0;font-size:13px;color:var(--muted)}
+.stepnav button.done{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.stepnav button.cur{color:var(--ink);font-weight:600}
+.stepnav button:disabled{cursor:default}
+.stepnav span{color:var(--line)}
+.back:disabled{visibility:hidden}
+.prog{flex:1;height:2px;background:var(--line);position:relative;overflow:hidden}
+.prog i{position:absolute;inset:0 auto 0 0;background:var(--ink);transition:width .35s}
+.wiz-count{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.q{margin:26px 0 8px;font-size:clamp(34px,6.5vw,52px);line-height:1.08}
+.qsub{color:var(--muted);margin:0 0 26px;max-width:52ch}
+.pane{animation:paneIn .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes paneIn{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+.picked{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pchip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--muted)}
+.pchip b{color:var(--ink);font-weight:500}
+
+.dategrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
+.wk{grid-column:1/-1;margin-top:10px}
+.wk:first-child{margin-top:0}
+.date{border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:14px 10px;text-align:center;display:grid;transition:border-color .15s}
+.date:hover,.card:hover,.chip:hover{border-color:var(--ink)}
+.date .dw{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.date .dd{font-family:var(--display);font-size:36px;line-height:1.1}
+.date .dm{font-size:12px;color:var(--muted)}
+.sel,.date[aria-pressed="true"],.chip[aria-pressed="true"],.card[aria-pressed="true"]{background:var(--ink)!important;border-color:var(--ink)!important;color:var(--bg)!important}
+.date[aria-pressed="true"] *,.card[aria-pressed="true"] *,.chip[aria-pressed="true"] *{color:var(--bg)!important}
+
+.tgroup{margin-bottom:20px}
+.tgroup .label{margin-bottom:10px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:9px 16px;font-size:15px;display:inline-flex;gap:10px;align-items:baseline;transition:border-color .15s}
+.chip .mono{font-size:12px;color:var(--muted)}
+
+.cards{display:grid;gap:12px}
+.card{border:1px solid var(--line);background:var(--bg);border-radius:var(--r);padding:20px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;transition:border-color .15s}
+.card h3{font-size:28px}
+.card .price{font-family:var(--display);font-size:32px;white-space:nowrap}
+.card .price small{font-family:var(--body);font-size:13px;color:var(--muted)}
+.card .arrow{font-size:20px;color:var(--muted)}
+.subhead{margin:28px 0 12px}
+.rates{font-size:13px;color:var(--muted);margin-top:12px;display:flex;flex-wrap:wrap;gap:4px 18px}
+
+.counter{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px;border:1px solid var(--line);border-radius:var(--r)}
+.stepper{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:0 0 auto}
+.stepper button{border:0;background:var(--bg);width:44px;height:44px;font-size:20px}
+.stepper output{min-width:44px;text-align:center;font-family:var(--mono);font-size:18px}
+.includes{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.inc{font-size:13px;padding:4px 12px;border-radius:999px;background:var(--soft)}
+.next-row{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:26px;flex-wrap:wrap}
+.running{font-size:14px;color:var(--muted)}
+.running b{font-family:var(--display);font-size:28px;color:var(--ink);font-weight:400;margin-left:6px}
+
+.person{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px}
+.person .grow{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.person .x{border:0;background:none;color:var(--muted);font-size:20px;line-height:1}
+.plist{display:grid;gap:8px;margin-top:14px}
+.addp{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;margin-top:10px}
+.addp input{padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-width:0}
+
+.review{border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.review .line{display:flex;justify-content:space-between;gap:14px;padding:14px 20px;border-top:1px solid var(--line)}
+.review .line:first-child{border-top:0}
+.review .line span:last-child{text-align:right}
+.review .line button{border:0;background:none;color:var(--muted);text-decoration:underline;font-size:13px;padding:0;margin-left:8px}
+.review .tot{background:var(--soft);align-items:baseline}
+.review .tot strong{font-family:var(--display);font-size:40px;font-weight:400}
+
+/* Reservation summary (top of booking) */
+.resv{border:1px solid var(--line);border-radius:var(--r);margin-bottom:6px;overflow:hidden}
+.resv-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.resv-h h2{font-size:22px}
+.resv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.resv-grid button{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg);text-align:left;padding:12px 18px;display:grid;gap:2px;min-width:0}
+.resv-grid button:nth-child(3n){border-right:0}
+.resv-grid button:nth-last-child(-n+3){border-bottom:0}
+.resv-grid button:disabled{cursor:default}
+.resv-grid .v{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.resv-grid .v.empty{color:var(--muted);font-weight:400}
+.resv-grid .now{background:var(--soft)}
+.resv-tot{display:flex;justify-content:space-between;align-items:baseline;padding:12px 18px;background:var(--soft);border-top:1px solid var(--line)}
+.resv-tot b{font-family:var(--display);font-size:28px;font-weight:400}
+
+/* Booking calendar */
+.bcal{border:1px solid var(--line);border-radius:var(--r);padding:18px;max-width:520px}
+.bcal .day.open:hover{border-color:var(--ink)}
+.navb:disabled{opacity:.3;cursor:default}
+
+.how{list-style:none;counter-reset:how;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.how li{counter-increment:how;background:var(--bg);padding:12px 14px;display:grid;gap:1px;font-size:14px}
+.how li::before{content:counter(how);font-family:var(--mono);font-size:11px;color:var(--muted)}
+.how b{font-weight:500}
+.how span{color:var(--muted);font-size:12.5px}
+
+/* Time availability */
+.avsum{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px;padding:12px 16px;border:1px solid var(--line);border-radius:12px}
+.avsum b{font-family:var(--display);font-size:26px;font-weight:400}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.slot{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 14px;text-align:left;display:grid;gap:1px;transition:border-color .15s}
+.slot:hover:not(:disabled){border-color:var(--ink)}
+.slot .st{font-weight:500}
+.slot .sub{font-size:12.5px;color:var(--muted)}
+.slot .sub.few{color:var(--sun)}
+.slot:disabled{background:var(--soft);cursor:not-allowed}
+.slot:disabled .st{color:var(--muted);text-decoration:line-through}
+.slot[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.slot[aria-pressed="true"] .sub{color:var(--bg)}
+.avlegend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.avlegend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1px solid var(--line)}
+
+.slot.alt{grid-column:span 2;background:var(--soft);cursor:default;gap:8px}
+.slot.alt .st{color:var(--muted);text-decoration:line-through}
+.altchips{display:flex;flex-wrap:wrap;gap:6px}
+.altchips button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:5px 11px;font-size:13px;display:inline-flex;gap:6px;align-items:baseline}
+.altchips button:hover{border-color:var(--ink)}
+.altchips .mono{font-size:11.5px;color:var(--muted)}
+
+/* Confirmation */
+.confirm{max-width:640px;margin:0 auto;display:grid;gap:22px}
+.confirm h1{font-size:clamp(38px,7vw,58px)}
+.email{border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.email-head{padding:14px 20px;border-bottom:1px solid var(--line);font-size:14px;display:grid;gap:2px;background:var(--soft)}
+.email-body{padding:24px}
+.ticket{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;margin:18px 0;padding:18px;border:1px solid var(--line);border-radius:12px}
+.ticket div{display:grid}
+.code{font-family:var(--mono);font-size:22px;letter-spacing:.12em}
+.foot{font-size:12.5px;color:var(--muted);margin-top:14px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+
+/* Page headers */
+.phead{margin-bottom:26px;display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.phead h1{font-size:clamp(36px,6vw,54px);line-height:1.05}
+
+/* Calendar */
+.cal-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.cal{border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.cal-h h2{font-size:30px}
+.navb{border:1px solid var(--line);background:var(--bg);width:36px;height:36px;border-radius:50%}
+.month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.month .wd{font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-align:center;color:var(--muted);padding:4px 0}
+.day{aspect-ratio:1;max-width:100%;border:1px solid transparent;border-radius:10px;background:var(--bg);display:grid;place-items:center;position:relative;font-variant-numeric:tabular-nums;font-size:15px}
+.day.open{border-color:var(--line)}
+.day.closed{color:var(--muted);opacity:.4;cursor:default}
+.day.today{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.day.has::after{content:"";position:absolute;bottom:16%;width:6px;height:6px;border-radius:50%;background:var(--sun)}
+.day.sel::after{background:var(--bg)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1px solid var(--line)}
+
+.blist{display:grid;gap:12px}
+.bcard{border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;gap:10px}
+.bcard-top{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.bcard h3{font-size:26px}
+.pill{font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.pill.gold{border-color:var(--sun);color:var(--sun)}
+.bmeta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--muted)}
+.empty{padding:30px;text-align:center;border:1px dashed var(--line);border-radius:var(--r);color:var(--muted)}
+.panel{border-top:1px solid var(--line);padding-top:14px;display:grid;gap:10px}
+.prow{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.dlog{font-size:13px;color:var(--muted)}
+
+/* Add-reservation prompt */
+.ask{border:1px solid var(--ink);border-radius:var(--r);padding:22px;display:grid;gap:12px;animation:paneIn .3s cubic-bezier(.2,.8,.2,1)}
+.ask h3{font-size:30px;line-height:1.1}
+
+/* Account */
+.acc-grid{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;align-items:start}
+.profile{border:1px solid var(--line);border-radius:var(--r);padding:22px;display:grid;gap:14px;text-align:center}
+.profile .avatar{width:64px;height:64px;font-size:22px;margin:0 auto;font-family:var(--display)}
+.profile h3{font-size:26px}
+.stats{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);padding-top:14px}
+.stats div{display:grid}
+.stats b{font-family:var(--display);font-size:30px;font-weight:400}
+.subtabs{display:flex;gap:18px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.subtabs button{border:0;background:none;padding:10px 0;color:var(--muted);font-weight:500;border-bottom:1.5px solid transparent;margin-bottom:-1px}
+.subtabs button[aria-pressed="true"]{color:var(--ink);border-color:var(--ink)}
+
+/* Reservation tiles */
+.tiles{display:grid;gap:10px;max-width:640px}
+.tile{width:100%;border:1px solid var(--line);border-radius:18px;background:var(--bg);padding:14px 18px;text-align:left;display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:6px 18px;transition:border-color .15s,transform .15s}
+.tile .dw{grid-column:1;grid-row:1;min-width:9.5em}
+.tile .dd{grid-column:2;grid-row:1}
+.tile .tb{grid-column:3;grid-row:1;font-size:15px}
+.tile:hover{border-color:var(--ink)}
+.tile .dw{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.tile .dd{font-family:var(--display);font-size:40px;line-height:1;min-width:1.4em}
+.tile .tb{line-height:1.3}
+.tile .tb span{display:block;color:var(--muted);font-size:13px}
+.tile.next{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tile.next .dw,.tile.next .tb span{color:var(--bg);opacity:.75}
+.tile.add{border-style:dashed;display:flex;justify-content:center;align-items:center;color:var(--muted);gap:10px}
+.tile.add b{font-family:var(--display);font-size:32px;font-weight:400;line-height:1;color:var(--ink)}
+.tiles.past .tile{opacity:.6}
+.tiles.past .tile .dd{font-size:34px}
+.profile{margin-top:34px;border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.profile .avatar{width:52px;height:52px;font-size:20px;font-family:var(--display)}
+.profile .who{flex:1;min-width:0}
+.profile h3{font-size:24px}
+
+/* Reservation detail */
+.rd{max-width:720px;margin:0 auto;display:grid;gap:22px}
+.rd-top{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.rd-top h1{font-size:clamp(36px,6vw,52px);line-height:1.05}
+.dgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.dgrid div{padding:14px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;gap:2px;min-width:0}
+.dgrid div:nth-child(3n){border-right:0}
+.dgrid div:nth-last-child(-n+3){border-bottom:0}
+.dgrid b{font-weight:500}
+.order{border:1px solid var(--ink);border-radius:var(--r);padding:22px;display:grid;gap:14px}
+.order h2{font-size:30px}
+.orow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:14px;border-top:1px solid var(--line)}
+
+/* Split */
+.joinbox{border:1px solid var(--ink);border-radius:var(--r);padding:16px;display:grid;gap:10px;margin-bottom:8px}
+.jrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.jrow input{padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;min-width:0}
+.jrow input:focus{outline:none;border-color:var(--ink)}
+.jcard{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:8px;animation:paneIn .3s cubic-bezier(.2,.8,.2,1)}
+.jcard h3{font-size:26px}
+.splitmini{display:grid;gap:10px;margin:14px 0 4px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;font-size:15px}
+.splitmini .plist{margin-top:0}
+.splitmini .person{padding:8px 12px}
+.pick .btn{background:var(--accent);color:var(--accent-ink);border:0;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:8px 16px}
+.split-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:start}
+.pick{display:grid;gap:8px}
+.pick button{text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;gap:10px}
+.share-box{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px;border-radius:12px;background:var(--soft);margin-top:14px}
+.bar{height:3px;background:var(--line);overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:var(--ink);transition:width .3s}
+.toggle{display:flex;align-items:center;gap:8px}
+.toggle input{width:17px;height:17px;accent-color:var(--ink)}
+
+.toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;z-index:20;opacity:0;transition:opacity .2s;pointer-events:none;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1}
+
+/* ---------- Back office ---------- */
+#staff{min-height:100vh}
+.st-days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px;scrollbar-width:thin}
+.st-days button{flex:0 0 auto;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:14px;white-space:nowrap}
+.st-days button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.st-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-bottom:28px}
+.st-stats div{padding:16px 18px;border-right:1px solid var(--line);display:grid;gap:2px}
+.st-stats div:last-child{border-right:0}
+.st-stats b{font-family:var(--display);font-size:36px;font-weight:400;line-height:1.1;font-variant-numeric:tabular-nums}
+.st-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 12px}
+.st-h h2{font-size:28px}
+.st-locs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:32px}
+.st-loc{border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:12px;min-width:0}
+.st-loc h3{font-size:24px}
+.st-loc .cap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.st-loc input,.limits input{width:78px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-family:var(--mono);font-variant-numeric:tabular-nums}
+.st-loc input:focus,.limits input:focus{outline:none;border-color:var(--ink)}
+.occ{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));gap:2px}
+.occ i{height:28px;border-radius:3px;background:var(--soft);position:relative}
+.occ i.full{outline:1.5px solid var(--sun);outline-offset:-1.5px}
+.occ-axis{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-family:var(--mono)}
+.peak{font-size:14px}
+.peak b{font-family:var(--display);font-size:26px;font-weight:400}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);margin-bottom:32px}
+table.st{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+table.st th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.st td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+table.st tr:last-child td{border-bottom:0}
+table.st td.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+table.st .sm{display:block;font-size:12.5px;color:var(--muted)}
+.limits{border-collapse:collapse;width:100%;min-width:520px;font-size:14px}
+.limits th,.limits td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left}
+.limits th{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.limits tr.def td{background:var(--soft)}
+.limits .booked{font-size:12px;color:var(--muted);margin-left:6px}
+.limits .over{color:var(--danger)}
+.st-note{font-size:13px;color:var(--muted);margin:-20px 0 32px}
+.demo-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;border-radius:12px;background:var(--soft);margin-bottom:24px;font-size:14px}
+.demo-bar b{font-weight:600;margin-right:6px}
+.modesw{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--bg)}
+.modesw button{border:0;background:none;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:500;color:var(--muted)}
+.modesw button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+@media (max-width:860px){
+  .cal-grid,.split-grid,.acc-grid,.st-locs{grid-template-columns:minmax(0,1fr)}
+  .tabs{display:none}
+  .tagline{font-size:10px;letter-spacing:.16em;padding-left:12px}
+  .top-in .avatar{margin-left:auto}
+  .bottom-tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--bg);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));justify-content:space-around}
+  .bottom-tabs button{flex:1 1 0;min-width:0;border:0;background:none;color:var(--muted);font-size:10.5px;line-height:1.25;letter-spacing:.08em;text-transform:uppercase;padding:10px 6px;font-weight:500;border-top:1.5px solid transparent;text-wrap:balance}
+  .bottom-tabs button[aria-current="page"]{color:var(--ink);border-color:var(--ink)}
+}
+@media (max-width:560px){
+  .addp{grid-template-columns:minmax(0,1fr)}
+  .card{padding:16px}
+  .card h3{font-size:24px}
+  .card .price{font-size:26px}
+  .dategrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .st-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .st-stats div:nth-child(2){border-right:0}
+  .st-stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .ticket{grid-template-columns:minmax(0,1fr)}
+  .dgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dgrid div:nth-child(3n){border-right:1px solid var(--line)}
+  .dgrid div:nth-child(2n){border-right:0}
+  .dgrid div:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  .dgrid div:nth-last-child(-n+2){border-bottom:0}
+  .resv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .resv-grid button:nth-child(3n){border-right:1px solid var(--line)}
+  .resv-grid button:nth-child(2n){border-right:0}
+  .resv-grid button:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  .resv-grid button:nth-last-child(-n+2){border-bottom:0}
+  .slots{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .slot.alt{grid-column:1/-1}
+  .how{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* ---------- Public pages (Home, Beaches, Pricing, FAQ) ---------- */
+.logo.xl{width:min(280px,60vw);margin:0 auto 30px}
+.hero{padding:40px 0 10px;text-align:center}
+.hero h1{font-size:clamp(42px,8vw,80px);line-height:1.02;max-width:14ch;margin:0 auto}
+.hero .lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:40ch;margin:20px auto 30px}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.horizon{margin:56px 0 8px;height:100px;position:relative}
+.horizon::before{content:"";position:absolute;left:50%;top:0;width:100px;height:100px;border-radius:50%;transform:translateX(-50%);background:radial-gradient(circle,#F4E3B8 0 40%,transparent 70%)}
+.horizon::after{content:"";position:absolute;inset:auto 0 0 0;height:54px;background:repeating-linear-gradient(180deg,transparent 0 10px,var(--line) 10px 11px)}
+.pub{display:grid;gap:0}
+.pub .blk{padding:56px 0;border-top:1px solid var(--line)}
+.shead{display:grid;gap:10px;margin-bottom:34px;max-width:640px}
+.shead h1,.shead h2{font-size:clamp(36px,5.5vw,54px);line-height:1.05}
+.shead p{color:var(--muted);margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;counter-reset:s;margin:0;padding:0}
+.steps li{list-style:none;background:var(--bg);padding:26px 22px;display:grid;gap:8px;align-content:start;counter-increment:s}
+.steps li::before{content:"0" counter(s);font-family:var(--mono);font-size:13px;color:var(--muted)}
+.steps h3{font-size:28px;line-height:1.1}
+.steps p{color:var(--muted);font-size:15.5px;margin:0}
+.beaches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.beach{border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.beach .art{height:160px;position:relative;background:linear-gradient(180deg,#F7F4EC 0 58%,#EFE7D3 58% 100%)}
+.beach .art::before{content:"";position:absolute;left:0;right:0;top:44%;height:22%;background:repeating-linear-gradient(180deg,#E4EAF2 0 3px,#F7F4EC 3px 8px)}
+.beach .sunb{position:absolute;width:46px;height:46px;border-radius:50%;background:#F1D9A0;top:20%}
+.beach .umb{position:absolute;bottom:18%;width:64px;height:30px;border-radius:64px 64px 0 0;background:var(--ink)}
+.beach .umb::after{content:"";position:absolute;left:50%;top:28px;width:2px;height:34px;background:var(--ink)}
+.beach .body{padding:20px 22px 22px;display:grid;gap:4px}
+.beach h3{font-size:30px}
+.prices{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+.pcard{border:1px solid var(--line);border-radius:var(--r);padding:30px;display:grid;gap:12px;align-content:start}
+.pcard.feature{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pcard.feature .muted,.pcard.feature .label{color:rgba(255,255,255,.72)}
+.pcard.feature .btn{background:#fff;color:var(--ink);justify-self:start;margin-top:6px}
+.pcard .big{font-family:var(--display);font-size:64px;line-height:1}
+.pcard .big small{font-family:var(--body);font-size:15px;opacity:.7;margin-left:6px}
+.pcard ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.pcard ul li{padding-left:22px;position:relative}
+.pcard ul li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:1px;background:currentColor}
+.rate{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.rate:first-of-type{border-top:0}
+.rate b{font-family:var(--display);font-size:30px;font-weight:400;line-height:1}
+.addons{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.addons span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
+.faq{border-top:1px solid var(--line);max-width:820px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-size:19px;font-weight:500;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:12px;font-family:var(--display);font-size:32px;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 40px 22px 0;color:var(--muted);margin:0}
+.tabs button{white-space:nowrap}
+@media (max-width:1100px){.top-in .tagline{display:none}}
+#tab-staff,#staff-box,#demo-line{display:none!important}
+.seg{grid-template-columns:1fr 1fr!important}
+.ownerbtn{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;font-weight:500;font-size:13px;flex:0 0 auto}
+#loginbtn{display:none!important}
+#welcome{min-height:100vh;display:grid;align-content:center;padding:32px 16px}
+#welcome[hidden]{display:none}
+.homehead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;padding:20px 0 40px}
+.homehead h1{font-size:clamp(36px,6vw,56px);line-height:1.05;max-width:16ch}
+.bigfoot{margin-top:64px;padding-top:40px;border-top:1px solid var(--line)}
+.bf-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:32px;align-items:start}
+.bigfoot h4{margin:0 0 10px;font:500 12px var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.bigfoot p{margin:0 0 10px;font-size:15px}
+.bigfoot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.bigfoot a{color:var(--ink);text-decoration:none}
+.bigfoot a:hover{text-decoration:underline}
+.bigfoot ul button{border:0;background:none;padding:0;color:var(--ink);font-size:15px}
+.bigfoot ul button:hover{text-decoration:underline}
+.bf-copy{margin-top:28px!important;font-size:13px!important;color:var(--muted)}
+.ph,.bigfoot a.ph{color:#D32F2F!important}
+@media (max-width:860px){.bf-grid{grid-template-columns:minmax(0,1fr)}}
+.nextbar{margin-top:40px;display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.acct-links{display:flex;gap:8px;flex-wrap:wrap}
+.loginbtn{border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:500;font-size:14px;flex:0 0 auto}
+.authback{justify-self:start;border:0;background:none;color:var(--muted);padding:0;font-size:14px}
+.authback:hover{color:var(--ink)}
+.authnote{margin:0;text-align:center;font-size:14px;color:var(--muted)}
+.sitefoot{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.sitefoot button{border:0;background:none;color:var(--muted);padding:0;text-decoration:underline;text-underline-offset:3px;font-size:14px}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.beaches,.prices{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}.pcard{padding:22px}.hero{padding-top:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}#intro{display:none}}
+</style>
+
+<div id="intro" aria-hidden="true">
+  <div class="stage">
+    <span class="logo half l"></span><span class="logo half r"></span>
+    <div class="tag label">Luxury Hamptons Beach Service</div>
+  </div>
+</div>
+
+<!-- WELCOME -->
+<section id="welcome" hidden>
+  <div class="hero">
+    <span class="logo xl" role="img" aria-label="PK Beach"></span>
+    <h1>Your chairs are waiting when you arrive.</h1>
+    <p class="lead">We set up your beach chairs before you get there and take everything down when you leave. You just show up.</p>
+    <div class="ctas"><button class="btn" type="button" id="w-signup">Create an account</button><button class="btn ghost" type="button" id="w-login">Log in</button></div>
+  </div>
+  <div class="horizon" aria-hidden="true"></div>
+  <p class="label" style="text-align:center;margin:18px 0 40px">Luxury Hamptons Beach Service</p>
+</section>
+
+<!-- AUTH -->
+<section id="auth">
+  <div class="auth-card">
+    <button type="button" class="authback" id="auth-back">← Back</button>
+    <div><span class="logo lg" role="img" aria-label="PK Beach"></span><small>Luxury Hamptons Beach Service</small></div>
+    <div class="seg" role="group" aria-label="Account">
+      <button id="tab-login" aria-pressed="true" type="button">Log in</button>
+      <button id="tab-signup" aria-pressed="false" type="button">Sign up</button>
+      <button id="tab-staff" aria-pressed="false" type="button">Staff</button>
+    </div>
+    <div id="staff-box" hidden style="display:grid;gap:14px">
+      <p style="margin:0">The back office shows every reservation, how full each beach is, and lets you set how many chairs each beach has on each day.</p>
+      <p class="muted" style="margin:0;font-size:14px">It opens with example reservations. The owner can switch to Live data to see real bookings and set real chair limits.</p>
+      <button class="btn" type="button" id="staff-login">Open the back office</button>
+    </div>
+    <form id="auth-form" novalidate style="display:grid;gap:14px">
+      <div class="field" id="name-field" hidden>
+        <label class="label" for="a-name">Full name</label>
+        <input id="a-name" autocomplete="name" placeholder="Your name">
+      </div>
+      <div class="field">
+        <label class="label" for="a-email">Email</label>
+        <input id="a-email" type="email" autocomplete="email" placeholder="you@email.com">
+      </div>
+      <div class="field">
+        <label class="label" for="a-pw">Password</label>
+        <input id="a-pw" type="password" autocomplete="current-password" placeholder="At least 6 characters">
+      </div>
+      <div class="err" id="a-err" role="alert"></div>
+      <button class="btn" id="a-submit" type="submit">Log in</button>
+    </form>
+    <p class="authnote" id="auth-why">Log in or create an account to reserve chairs and see your upcoming reservations.</p>
+    <p class="muted" id="demo-line" style="margin:0;font-size:14px;text-align:center">Just looking? <button class="linkbtn" id="demo" type="button">Try the demo account</button></p>
+  </div>
+</section>
+
+<!-- APP -->
+<div id="app" hidden>
+  <header class="top">
+    <div class="top-in">
+      <button type="button" data-view="home" aria-label="PK Beach home" style="border:0;background:none;padding:0"><span class="logo sm"></span></button>
+      <span class="label tagline">Luxury Hamptons Beach Service</span>
+      <nav class="tabs" aria-label="Sections">
+        <button data-view="home" aria-current="page">Home</button>
+        <button data-view="book">Reserve</button>
+        <button data-view="account">My trips</button>
+        <button data-view="faq">FAQ</button>
+      </nav>
+ <button class="ownerbtn" id="ownerbtn" type="button" hidden>Back office</button>
+      <button class="avatar" id="avatar" type="button" data-view="account" aria-label="Account" hidden></button>
+      <button class="loginbtn" id="loginbtn" type="button" data-view="account">Log in</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="v-home" hidden>
+      <div class="homehead">
+        <div><div class="label" id="home-hi">Welcome</div><h1>Your chairs are waiting when you arrive.</h1></div>
+        <button class="btn" type="button" data-view="book">Reserve your chairs</button>
+      </div>
+      <div class="pub">
+        <div class="blk">
+          <div class="shead"><span class="label">How it works</span><h2>A beach day with nothing to carry.</h2></div>
+          <ol class="steps">
+            <li><h3>Reserve</h3><p>Pick your day, beach, how long you'll stay, your arrival time and how many chairs.</p></li>
+            <li><h3>We set up</h3><p>Our crew has your chairs and umbrella ready before you arrive.</p></li>
+            <li><h3>Relax</h3><p>Show your reservation code. Order towels or water to your chair from My trips.</p></li>
+            <li><h3>Walk away</h3><p>When your time is up, just leave. We pack everything up.</p></li>
+          </ol>
+        </div>
+        <div class="blk" id="home-beaches">
+          <div class="shead"><span class="label">Where we are</span><h2>Our beaches.</h2><p>Which beaches are open can change week to week. When you reserve, you'll only see the beaches open on your day.</p></div>
+      <div class="beaches">
+        <article class="beach"><div class="art" aria-hidden="true"><span class="sunb" style="left:18%"></span><span class="umb" style="left:56%"></span></div><div class="body"><span class="label">Southampton</span><h3>Coopers Beach</h3></div></article>
+        <article class="beach"><div class="art" aria-hidden="true"><span class="sunb" style="left:62%"></span><span class="umb" style="left:20%"></span></div><div class="body"><span class="label">Water Mill</span><h3>Flying Point Beach</h3></div></article>
+        <article class="beach"><div class="art" aria-hidden="true"><span class="sunb" style="left:40%"></span><span class="umb" style="left:68%"></span></div><div class="body"><span class="label">Bridgehampton</span><h3>Ocean Road Beach</h3></div></article>
+        <article class="beach"><div class="art" aria-hidden="true"><span class="sunb" style="left:26%"></span><span class="umb" style="left:62%"></span></div><div class="body"><span class="label">Sagaponack</span><h3>Sagg Main Beach</h3></div></article>
+      </div>
+        </div>
+        <div class="blk" id="home-pricing">
+          <div class="shead"><span class="label">Pricing</span><h2>Simple, per chair.</h2><p>Setup and takedown are always included. Every chair comes with an umbrella and a towel.</p></div>
+      <div class="prices">
+        <div class="pcard feature">
+          <span class="label">Full day</span>
+          <div class="big">$200<small>per chair</small></div>
+          <p class="muted" style="margin:0">5+ hours, until we close at 6 PM. Arrive by 1 PM.</p>
+          <ul><li>Chair set up before you arrive</li><li>Stay until close</li><li>Full takedown when you leave</li></ul>
+          <button class="btn" type="button" data-view="book">Reserve a full day</button>
+        </div>
+        <div class="pcard">
+          <span class="label">By the hour</span>
+          <div class="rate"><span>30 minutes</span><b>$50</b></div>
+          <div class="rate"><span>1 hour</span><b>$75</b></div>
+          <div class="rate"><span>2 hours</span><b>$150</b></div>
+          
+        </div>
+      </div>
+      <div class="addons"><span>Extra towel <span class="mono muted">$10</span></span><span>Bottled water <span class="mono muted">$5</span></span><span>Brought right to your chair</span></div>
+          <div class="nextbar"><button class="btn" type="button" data-view="book">Reserve your chairs →</button></div>
+        </div>
+      </div>
+      <footer class="bigfoot">
+        <div class="bf-grid">
+          <div>
+            <span class="logo md" role="img" aria-label="PK Beach"></span>
+            <h4>About us</h4>
+            <p>PK Beach is a luxury beach chair service in the Hamptons. We set up your chairs and umbrella before you arrive and take everything down when you leave, so your beach day starts the moment you step on the sand.</p>
+            <p class="ph">Add a line about who you are and why you started PK Beach.</p>
+          </div>
+          <div>
+            <h4>Contact us</h4>
+            <ul>
+              <li><a class="ph contact-email" href="mailto:">your-email@pkbeach.com</a></li>
+              <li><a class="ph contact-ig" href="https://instagram.com/" rel="noopener">@yourinstagram</a></li>
+              <li class="ph contact-phone">Phone number (optional)</li>
+            </ul>
+            <p class="muted" style="font-size:14px;margin-top:10px">Open Fridays, Saturdays and Sundays, Memorial Day weekend through Labor Day, 9 AM to 6 PM.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><button type="button" data-view="home">Home</button></li>
+              <li><button type="button" data-view="book">Reserve</button></li>
+              <li><button type="button" data-view="account">My trips</button></li>
+              <li><button type="button" data-view="faq">FAQ</button></li>
+            </ul>
+          </div>
+        </div>
+        <p class="bf-copy">© 2027 PK Beach · Luxury Hamptons Beach Service</p>
+      </footer>
+    </section>
+
+    
+
+    
+
+    <section id="v-faq" hidden>
+      <div class="shead"><span class="label">FAQ</span><h1>Good to know.</h1></div>
+      <div class="faq">
+        <details><summary>How do I reserve?</summary><p>Tap Reserve, then log in or create an account. Pick your day, beach, how long you'll stay, your arrival time and how many chairs. You'll see only times that still have chairs open.</p></details>
+        <details><summary>Where do I see my reservations?</summary><p>Open My reservations. Your upcoming trips are at the top with your reservation code, and past ones are below.</p></details>
+        <details><summary>How do I find my chairs?</summary><p>Show your reservation code to a PK Beach attendant when you arrive and they'll walk you over.</p></details>
+        <details><summary>Can my group split the cost?</summary><p>Yes. Add who's coming when you book, or share your code so friends can join the reservation and see their share.</p></details>
+        <details><summary>What if it rains or gets too windy?</summary><p>If weather makes it unsafe to set up, we cancel and give you a credit for the full amount to use on another day this season. Weather cancellations aren't refunded.</p></details>
+        <details><summary>Do I still need a beach parking permit?</summary><p>Yes. PK Beach handles your chairs, but parking permits are separate and come from the town or village.</p></details>
+        <details><summary>When are you open?</summary><p>Fridays, Saturdays and Sundays from Memorial Day weekend through Labor Day, plus Memorial Day and Labor Day, 9 AM to 6 PM.</p></details>
+        <details><summary>How do I pay?</summary><p>By card when you reserve, through Stripe's secure checkout. Your confirmation email has your reservation code.</p></details>
+      </div>
+      <footer class="bigfoot">
+        <div class="bf-grid">
+          <div>
+            <span class="logo md" role="img" aria-label="PK Beach"></span>
+            <h4>About us</h4>
+            <p>PK Beach is a luxury beach chair service in the Hamptons. We set up your chairs and umbrella before you arrive and take everything down when you leave, so your beach day starts the moment you step on the sand.</p>
+            <p class="ph">Add a line about who you are and why you started PK Beach.</p>
+          </div>
+          <div>
+            <h4>Contact us</h4>
+            <ul>
+              <li><a class="ph contact-email" href="mailto:">your-email@pkbeach.com</a></li>
+              <li><a class="ph contact-ig" href="https://instagram.com/" rel="noopener">@yourinstagram</a></li>
+              <li class="ph contact-phone">Phone number (optional)</li>
+            </ul>
+            <p class="muted" style="font-size:14px;margin-top:10px">Open Fridays, Saturdays and Sundays, Memorial Day weekend through Labor Day, 9 AM to 6 PM.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><button type="button" data-view="home">Home</button></li>
+              <li><button type="button" data-view="book">Reserve</button></li>
+              <li><button type="button" data-view="account">My trips</button></li>
+              <li><button type="button" data-view="faq">FAQ</button></li>
+            </ul>
+          </div>
+        </div>
+        <p class="bf-copy">© 2027 PK Beach · Luxury Hamptons Beach Service</p>
+      </footer>
+    </section>
+
+    <section id="v-book" hidden><div class="wiz" id="wiz"></div></section>
+    <section id="v-confirm" hidden></section>
+
+    <section id="v-calendar" hidden>
+      <div class="phead"><div><div class="label">Tap an open day to reserve</div><h1>Calendar</h1></div><button class="btn" type="button" id="cal-add">+ Add a reservation</button></div>
+      <div class="cal-grid">
+        <div class="cal">
+          <div class="cal-h">
+            <button class="navb" id="cal-prev" type="button" aria-label="Previous month">‹</button>
+            <h2 id="cal-title"></h2>
+            <button class="navb" id="cal-next" type="button" aria-label="Next month">›</button>
+          </div>
+          <div class="month" id="month"></div>
+          <div class="legend">
+            <span><i></i>Open, tap to reserve</span>
+            <span><i style="background:var(--sun);border-color:var(--sun);border-radius:50%"></i>Your booking</span>
+            <span><i style="opacity:.4"></i>Closed or past</span>
+          </div>
+        </div>
+        <div>
+          <div class="label" id="list-title" style="margin-bottom:10px">Upcoming</div>
+          <div class="blist" id="blist"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="v-split" hidden>
+      <div class="phead">
+        <div><div class="label">Join or share a reservation</div><h1>Combine reservation</h1></div>
+        <p class="muted" style="max-width:36ch;margin:0">One combined booking. Add who's coming and everyone sees their share.</p>
+      </div>
+      <div class="split-grid"><div class="pick" id="split-pick"></div><div id="split-detail"></div></div>
+    </section>
+
+    <section id="v-account" hidden>
+      <div class="phead"><div><div class="label" id="home-greet">Welcome back</div><h1>Your reservations</h1></div>
+        <div class="acct-links"><button class="btn small" type="button" data-view="book">+ New reservation</button><button class="btn ghost small" type="button" data-view="calendar">Calendar</button><button class="btn ghost small" type="button" data-view="split">Combine reservation</button></div></div>
+      <div class="tiles" id="tiles-up"></div>
+      <div id="past-wrap"><div class="label" style="margin:30px 0 12px">Past</div><div class="tiles past" id="tiles-past"></div></div>
+      <aside class="profile" id="profile"></aside>
+    </section>
+
+    <section id="v-resv" hidden></section>
+  </main>
+
+  <nav class="bottom-tabs" aria-label="Sections">
+    <button data-view="home" aria-current="page">Home</button>
+    <button data-view="book">Reserve</button>
+    <button data-view="account">My trips</button>
+    <button data-view="faq">FAQ</button>
+  </nav>
+</div>
+
+<section id="staff" hidden>
+  <header class="top">
+    <div class="top-in">
+      <span class="logo sm" role="img" aria-label="PK Beach"></span>
+      <span class="label tagline">Back office</span>
+      <button class="btn ghost small" type="button" id="staff-exit" style="margin-left:auto">Exit</button>
+    </div>
+  </header>
+  <main id="staff-main"></main>
+</section>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ====== Config: rename beaches here ====== */
+const BEACHES = [
+  { id:"coopers",   name:"Coopers Beach",      note:"Southampton" },
+  { id:"flying",    name:"Flying Point Beach", note:"Water Mill" },
+  { id:"oceanroad", name:"Ocean Road Beach",   note:"Bridgehampton" },
+  { id:"sag",       name:"Sagg Main Beach",    note:"Sagaponack" }
+];
+/* Beaches no longer offered stay here so older reservations still show their name. */
+const ALL_BEACHES = BEACHES.concat([{ id:"hollywood", name:"Hollywood Beach", note:"" }]);
+const OPEN = 9*60, CLOSE = 18*60, FULL_LEN = 300;
+const DURATIONS = [30,60,120,150,180,210,240,270];
+const TOWEL = 10, WATER = 5, FULL_DAY = 200;
+
+function chairRate(pkg, min){
+  if(pkg==="full") return FULL_DAY;
+  if(min===30) return 50;
+  if(min===60) return 75;
+  return 150 + 30*((min-120)/30);
+}
+function durLabel(min){ if(min<60) return min+" min"; const h=Math.floor(min/60), m=min%60; return h+" hr"+(h>1?"s":"")+(m?" 30 min":""); }
+const $ = s => document.querySelector(s);
+const money = n => "$" + (Math.round(n*100)/100).toLocaleString("en-US",{minimumFractionDigits:Number.isInteger(Math.round(n*100)/100)?0:2,maximumFractionDigits:2});
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ====== Storage (this browser only) ====== */
+let mem = { users:{}, session:null, bookings:{} };
+try{ const raw = localStorage.getItem("pkbeach2"); if(raw) mem = JSON.parse(raw); }catch(e){}
+function save(){ try{ localStorage.setItem("pkbeach2", JSON.stringify(mem)); }catch(e){} }
+async function hash(s){ try{ const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join(""); }catch(e){ return "p:"+btoa(unescape(encodeURIComponent(s))); } }
+
+/* ====== Dates ====== */
+const pad = n => String(n).padStart(2,"0");
+const ymd = d => d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const parse = s => { const [y,m,d]=s.split("-").map(Number); return new Date(y,m-1,d); };
+/* ====== Season: change these dates each year ======
+   Open Friday, Saturday and Sunday, plus the holiday Mondays listed. */
+const SEASON_START = "2027-05-28", SEASON_END = "2027-09-06";
+const HOLIDAYS = ["2027-05-31","2027-09-06"];
+const isOpenDay = d => { const s = ymd(d); return s>=SEASON_START && s<=SEASON_END && ([5,6,0].includes(d.getDay()) || HOLIDAYS.includes(s)); };
+const fmtDate = s => parse(s).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
+const fmtShort = s => parse(s).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});
+const toMin = t => { const [h,m]=t.split(":").map(Number); return h*60+m; };
+const toT = m => pad(Math.floor(m/60))+":"+pad(m%60);
+const fmtTime = m => { const h=Math.floor(m/60), mm=m%60, ap=h>=12?"PM":"AM"; return ((h+11)%12+1)+(mm?":"+pad(mm):"")+" "+ap; };
+const endMin = b => b.pkg==="full" ? CLOSE : toMin(b.start)+b.minutes;
+const nowMin = () => { const n=new Date(); return n.getHours()*60+n.getMinutes(); };
+function startTimes(date){
+  const out=[], today = date===ymd(new Date());
+  for(let m=OPEN; m+30<=CLOSE; m+=30) if(!today || m >= nowMin()+30) out.push(m);
+  return out;
+}
+function openDates(){
+  const out=[], d=new Date(); d.setHours(0,0,0,0);
+  for(let i=0;i<366;i++){ const s=ymd(d); if(isOpenDay(d) && startTimes(s).length) out.push(s); d.setDate(d.getDate()+1); }
+  return out;
+}
+
+/* ====== Live data ======
+   When the page runs live, reservations, chair counts per half hour and the
+   staff-set chair limits are kept in the app's shared store. Otherwise
+   everything stays in this browser. */
+let DB = null, UID = null, IS_ADMIN = false, READY = false;
+const DEFAULT_CAP = 7;
+const live = { resv:{}, slots:{}, cap:{}, defaults:{}, joins:{}, hostJoins:{} };
+let myDoc = { bookings:{} };
+const slotKey = (beach,date) => beach+"_"+date;
+function capacity(date, beach){
+  const c = live.cap[slotKey(beach,date)];
+  if(c && typeof c.chairs==="number") return c.chairs;
+  return typeof live.defaults[beach]==="number" ? live.defaults[beach] : DEFAULT_CAP;
+}
+function slotCounts(date, beach){
+  if(DB){ const d = live.slots[slotKey(beach,date)]; return (d && d.m) || {}; }
+  const m = {};
+  for(const list of Object.values(mem.bookings)) for(const b of list) if(b.date===date && b.beach===beach && !b.example)
+    for(let t=toMin(b.start); t<endMin(b); t+=30) m[t]=(m[t]||0)+b.chairs;
+  return m;
+}
+const takenAt = (date, beach, m) => slotCounts(date, beach)[m] || 0;
+function chairsLeft(date, beach, start, len){
+  const cap = capacity(date, beach), m = slotCounts(date, beach);
+  let left = cap;
+  for(let t=start; t<start+len; t+=30) left = Math.min(left, cap - (m[t]||0));
+  return Math.max(0,left);
+}
+let writing = Promise.resolve();
+function writeMine(){
+  const body = { uid:UID, bookings:myDoc.bookings, joined:myDoc.joined||{}, updated:Date.now() };
+  writing = writing.then(() => DB.doc("resv/"+UID).set(body)).catch(() => toast("Couldn't save that change. Check your connection and try again."));
+  return writing;
+}
+function persist(b){
+  if(b.joined) return;
+  if(b.example || !DB){ save(); return; }
+  myDoc.bookings = { ...(myDoc.bookings||{}), [b.id]: b }; writeMine(); syncJoinDoc(b);
+}
+/* A reservation's code opens a shared "join" card so friends can join it.
+   It carries only first names and the reservation basics, never emails. */
+const joinSent = {};
+async function syncJoinDoc(b){
+  if(!DB || b.example || b.joined) return;
+  const body = { code:b.code, host:UID, hostName:(b.guest||(me()&&me().name)||"").split(" ")[0], bookingId:b.id, beach:b.beach, date:b.date, start:b.start,
+    pkg:b.pkg, minutes:b.minutes, chairs:b.chairs, total:total(b), people:Math.max(1,(b.split||[]).length) };
+  const key = JSON.stringify(body); if(joinSent[b.code]===key) return; joinSent[b.code] = key;
+  const ref = DB.doc("joins/"+b.code);
+  try{ await ref.update({ ...body, updated:Date.now() }); }
+  catch(e){ try{ await ref.set({ ...body, members:[], updated:Date.now() }); }catch(e2){ delete joinSent[b.code]; } }
+}
+function mergeMembers(){
+  for(const d of Object.values(live.hostJoins)){
+    const b = myDoc.bookings && myDoc.bookings[d.bookingId]; if(!b) continue;
+    let changed = false;
+    for(const m of (d.members||[])){
+      if((b.split||[]).some(p => p.uid===m.uid && p.name===m.name)) continue;
+      if(!b.split || !b.split.length) b.split = [{ name:b.guest||(me()&&me().name)||"Host", email:b.email||"", paid:true, me:true }];
+      b.split.push({ name:m.name, email:"", paid:false, uid:m.uid, joined:true }); changed = true;
+    }
+    if(changed){ persist(b); toast("Someone joined your "+ALL_BEACHES.find(x=>x.id===b.beach).name+" reservation"); }
+  }
+}
+const joinSubs = {};
+function syncJoinedSubs(){
+  for(const code of Object.keys(myDoc.joined||{})){
+    if(joinSubs[code]) continue;
+    joinSubs[code] = DB.doc("joins/"+code).onSnapshot(s => { live.joins[code] = s.exists ? s.data() : null; refresh(); }, ()=>{});
+  }
+}
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function commitNew(bk){
+  if(!DB){ (mem.bookings[mem.session] ||= []).push(bk); save(); return; }
+  const ref = DB.doc("slots/"+slotKey(bk.beach,bk.date));
+  let got = false;
+  for(let i=0; i<8 && !got; i++){
+    try{ got = (await ref.acquire({ holder:UID+":"+bk.id, ttlMs:8000 })).acquired; }catch(e){}
+    if(!got) await sleep(400 + Math.random()*600);
+  }
+  if(!got) throw new Error("busy");
+  const snap = await ref.get(), m = { ...((snap.exists && snap.data().m) || {}) };
+  const cap = capacity(bk.date, bk.beach), st = toMin(bk.start), en = endMin(bk);
+  for(let t=st; t<en; t+=30) if((m[t]||0) + bk.chairs > cap) throw new Error("full");
+  for(let t=st; t<en; t+=30) m[t] = (m[t]||0) + bk.chairs;
+  await ref.set({ beach:bk.beach, date:bk.date, m });
+  myDoc.bookings = { ...(myDoc.bookings||{}), [bk.id]: bk };
+  await writeMine(); syncJoinDoc(bk);
+}
+
+/* ====== Auth ====== */
+let mode="login";
+function setMode(m){
+  mode=m;
+  $("#tab-login").setAttribute("aria-pressed", m==="login");
+  $("#tab-signup").setAttribute("aria-pressed", m==="signup");
+  $("#tab-staff").setAttribute("aria-pressed", m==="staff");
+  $("#auth-form").hidden = m==="staff"; $("#staff-box").hidden = m!=="staff"; $("#demo-line").hidden = m==="staff";
+  if(m==="staff") return;
+  $("#name-field").hidden = m==="login";
+  $("#a-submit").textContent = m==="login" ? "Log in" : "Create account";
+  $("#a-pw").autocomplete = m==="login" ? "current-password" : "new-password";
+  $("#a-err").textContent = "";
+}
+$("#tab-login").onclick = () => setMode("login");
+$("#tab-signup").onclick = () => setMode("signup");
+$("#tab-staff").onclick = () => setMode("staff");
+$("#auth-form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const name=$("#a-name").value.trim(), email=$("#a-email").value.trim().toLowerCase(), pw=$("#a-pw").value;
+  const err = t => $("#a-err").textContent = t;
+  if(!/^\S+@\S+\.\S+$/.test(email)) return err("Enter a valid email address.");
+  if(pw.length<6) return err("Password needs at least 6 characters.");
+  const h = await hash(pw);
+  if(mode==="signup"){
+    if(!name) return err("Enter your name.");
+    if(mem.users[email]) return err("An account with this email already exists. Log in instead.");
+    mem.users[email] = { name, email, pw:h }; mem.bookings[email] = [];
+  } else {
+    const u = mem.users[email];
+    if(!u) return err("No account with that email. Tap Sign up to create one.");
+    if(u.pw !== h) return err("That password doesn't match. Try again.");
+  }
+  mem.session = email; save(); enter();
+});
+const uid = () => Math.random().toString(36).slice(2,10);
+function code(){ const c="ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; let s="PK-"; for(let i=0;i<6;i++) s+=c[Math.floor(Math.random()*c.length)]; return s; }
+$("#demo").onclick = () => {
+  const email="demo@pkbeach.com";
+  if(!mem.users[email]){
+    mem.users[email] = { name:"Demo Guest", email, pw:"demo" };
+    const d = openDates();
+    mem.bookings[email] = [
+      { id:uid(), code:code(), beach:"coopers", pkg:"full", minutes:FULL_LEN, chairs:3, date:d[2]||d[0], start:"10:00", deliveries:[{towels:2,waters:3,at:Date.now()}], created:Date.now(), example:true,
+        split:[{name:"Demo Guest",email,paid:true,me:true},{name:"Maya",email:"",paid:true},{name:"Jordan",email:"",paid:false}] },
+      { id:uid(), code:code(), beach:"hollywood", pkg:"time", minutes:120, chairs:2, date:d[5]||d[1], start:"15:00", deliveries:[], created:Date.now(), example:true, split:[] }
+    ];
+  }
+  mem.session = email; save(); enter();
+};
+function logout(){ mem.session=null; save(); setHeader(); welcome("home"); }
+
+const me = () => mem.users[mem.session];
+function myBookings(){
+  const local = (mem.bookings[mem.session] ||= []);
+  if(!DB) return local;
+  const joined = Object.values(myDoc.joined||{}).filter(j => j.email===mem.session).map(j => {
+    const d = live.joins[j.code] || j.snap; if(!d) return null;
+    return { id:"j_"+j.code, code:d.code, beach:d.beach, date:d.date, start:d.start, pkg:d.pkg, minutes:d.minutes, chairs:d.chairs,
+      deliveries:[], split:[], joined:true, hostName:d.hostName||"Your host", jTotal:d.total||0, people:d.people||1, members:d.members||[], created:j.at };
+  }).filter(Boolean);
+  return local.filter(b=>b.example).concat(Object.values(myDoc.bookings||{}).filter(b=>b.email===mem.session && b.status!=="cancelled"), joined);
+}
+const initials = n => n.split(" ").map(w=>w[0]).join("").slice(0,2).toUpperCase();
+
+const PUBLIC = ["home","faq"];
+let pending = null;
+function setHeader(){
+  const u = me();
+  const hi = document.getElementById("home-hi"); if(hi) hi.textContent = u ? "Welcome, "+u.name.split(" ")[0] : "Welcome";
+  $("#avatar").hidden = !u; $("#loginbtn").hidden = !!u;
+  if(u) $("#avatar").textContent = initials(u.name);
+}
+function welcome(v){
+  pending = v;
+  $("#app").hidden = true; $("#staff").hidden = true; $("#auth").hidden = true; $("#welcome").hidden = false;
+  window.scrollTo({top:0});
+}
+$("#w-login").onclick = () => { $("#welcome").hidden = true; askLogin(pending || "home"); setMode("login"); };
+$("#w-signup").onclick = () => { $("#welcome").hidden = true; askLogin(pending || "home"); setMode("signup"); };
+function askLogin(v){
+  pending = v;
+  $("#welcome").hidden = true; $("#app").hidden = true; $("#staff").hidden = true; $("#auth").hidden = false;
+  setMode(mode==="staff" ? "login" : mode);
+  $("#auth-why").textContent = "Log in or create an account to reserve chairs and see your trips.";
+  window.scrollTo({top:0});
+}
+function enter(){
+  $("#auth").hidden=true; $("#app").hidden=false;
+  setHeader();
+  const v = pending || "home"; pending = null;
+  resetDraft(); show(v);
+}
+$("#auth-back").onclick = () => welcome(pending);
+
+
+/* ====== Navigation ====== */
+let curView = null;
+function show(v){
+  if(!me()){ welcome(v); return; }
+  $("#welcome").hidden = true; $("#auth").hidden = true; $("#app").hidden = false;
+  curView = v;
+  ["home","faq","book","confirm","calendar","split","account","resv"].forEach(k => $("#v-"+k).hidden = k!==v);
+  const tab = v==="confirm"||v==="book" ? "book" : (v==="resv"||v==="calendar"||v==="split") ? "account" : v;
+  document.querySelectorAll("nav [data-view]").forEach(b => b.getAttribute("data-view")===tab ? b.setAttribute("aria-current","page") : b.removeAttribute("aria-current"));
+  ({book:renderWiz, calendar:renderCalendar, split:renderSplit, account:renderAccount, resv:renderResv}[v]||(()=>{}))();
+  window.scrollTo({top:0});
+}
+document.querySelectorAll("[data-view]").forEach(b => b.onclick = () => { if(b.dataset.view==="book") resetDraft(); show(b.dataset.view); });
+
+/* ====== Booking wizard ====== */
+let draft, step;
+function resetDraft(){ draft = { date:null, start:null, beach:null, pkg:null, minutes:null, chairs:2, chairsSet:false, splitOn:null, split:[] }; step = 0; wcal = null; }
+const bookingLen = () => draft.pkg==="full" ? FULL_LEN : draft.minutes;
+const draftTotal = () => draft.pkg ? chairRate(draft.pkg, draft.minutes)*draft.chairs : 0;
+
+const STEPS = [
+  { key:"date",  q:"Reserve your chairs",        sub:"Start by picking a day. We're open Fridays, Saturdays and Sundays from Memorial Day weekend through Labor Day, 9 AM to 6 PM." },
+  { key:"beach", q:"Which beach?",               sub:"" },
+  { key:"pkg",   q:"How long will you stay?",    sub:"Prices are per chair." },
+  { key:"time",  q:"What time will you arrive?", sub:"Beach hours are 9 AM to 6 PM." },
+  { key:"chairs",q:"How many chairs?",           sub:"Add as many as you need. Every chair comes with an umbrella and a towel." },
+  { key:"review",q:"Review and confirm",         sub:"" }
+];
+function startBooking(d){ resetDraft(); draft.date=d; step=1; show("book"); }
+function go(n){ step = n; renderWiz(); window.scrollTo({top:0,behavior:"smooth"}); }
+const next = () => go(step+1);
+
+function summaryCard(){
+  const beach = draft.beach && ALL_BEACHES.find(b=>b.id===draft.beach);
+  const n = 1 + draft.split.length, t = draftTotal();
+  const cells = [
+    ["Date", draft.date && fmtShort(draft.date), 0],
+    ["Beach", beach && beach.name, 1],
+    ["Stay", draft.pkg && (draft.pkg==="full"?"Full day":durLabel(draft.minutes)), 2],
+    ["Arrive", draft.start && fmtTime(toMin(draft.start))+" – "+(draft.pkg==="full"?"6 PM":fmtTime(toMin(draft.start)+draft.minutes)), 3],
+    ["Chairs", step>4 || draft.chairsSet ? draft.chairs+" · umbrella & towel" : null, 4],
+    ["Split", draft.splitOn===null ? null : n>1 ? n+" people · "+money(t/n)+" each" : "Just me", 5]
+  ];
+  return `<section class="resv" aria-label="Your reservation">
+    <div class="resv-h"><h2>Your reservation</h2><span class="label">${cells.filter(c=>c[1]).length} of 6 set</span></div>
+    <div class="resv-grid">${cells.map(([k,v,i])=>`<button type="button" ${v&&i!==step?`data-jump="${i}"`:"disabled"} class="${i===step?"now":""}"><span class="label">${k}</span><span class="v ${v?"":"empty"}">${v?esc(v):i===step?"Choosing…":"—"}</span></button>`).join("")}</div>
+    <div class="resv-tot"><span class="label">${draft.pkg?money(chairRate(draft.pkg,draft.minutes))+" per chair":"Total"}</span><b>${money(t)}</b></div>
+  </section>`;
+}
+let wcal = null;
+
+function renderWiz(){
+  const S = STEPS[step];
+  let body = "";
+  if(S.key==="date"){
+    const open = new Set(openDates());
+    if(!wcal) wcal = draft.date ? parse(draft.date) : (openDates()[0] ? parse(openDates()[0]) : new Date());
+    const y=wcal.getFullYear(), mo=wcal.getMonth(), now=new Date(), minMonth = now.getFullYear()*12+now.getMonth();
+    const last = [...open].pop(), maxMonth = last ? parse(last).getFullYear()*12+parse(last).getMonth() : minMonth;
+    let g = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].map(d=>`<div class="wd">${d}</div>`).join("");
+    const first = new Date(y,mo,1).getDay(), days = new Date(y,mo+1,0).getDate();
+    for(let i=0;i<first;i++) g += `<div></div>`;
+    for(let d=1; d<=days; d++){
+      const s2 = ymd(new Date(y,mo,d)), ok = open.has(s2);
+      g += `<button type="button" class="day ${ok?"open":"closed"} ${s2===ymd(now)?"today":""} ${draft.date===s2?"sel":""}" ${ok?`data-date="${s2}"`:"disabled"} aria-label="${fmtDate(s2)}${ok?"":", closed"}">${d}</button>`;
+    }
+    body = `<div class="bcal"><div class="cal-h">
+        <button class="navb" type="button" id="wc-prev" aria-label="Previous month" ${y*12+mo<=minMonth?"disabled":""}>‹</button>
+        <h2>${new Date(y,mo,1).toLocaleDateString("en-US",{month:"long",year:"numeric"})}</h2>
+        <button class="navb" type="button" id="wc-next" aria-label="Next month" ${y*12+mo>=maxMonth?"disabled":""}>›</button></div>
+      <div class="month">${g}</div>
+      <div class="legend"><span><i></i>Open</span><span><i style="opacity:.4"></i>Closed</span></div></div>`;
+  }
+  if(S.key==="beach"){
+    const openB = BEACHES.filter(b => capacity(draft.date, b.id) > 0);
+    body = openB.length ? `<div class="cards">${openB.map(b=>`<button class="card" type="button" data-beach="${b.id}" aria-pressed="${draft.beach===b.id}"><span><h3>${b.name}</h3><span class="muted">${b.note}</span></span><span class="arrow">→</span></button>`).join("")}</div>` : `<div class="empty">No beaches are open on this day. Go back and pick another date.</div>`;
+  }
+  if(S.key==="pkg"){
+    body = `<div class="cards"><button class="card" type="button" data-pkg="full" aria-pressed="${draft.pkg==="full"}"><span><span class="label">Full day package</span><h3>5+ hours, until close</h3><span class="muted">Arrive by 1 PM, stay until 6 PM</span></span><span class="price">$200 <small>/ chair</small></span></button></div>
+      <div class="label subhead">Or by the time</div>
+      <div class="cards">${DURATIONS.map(m=>`<button class="card" type="button" data-min="${m}" aria-pressed="${draft.pkg==="time"&&draft.minutes===m}"><span><h3 style="font-size:24px">${durLabel(m)}</h3></span><span class="price">${money(chairRate("time",m))} <small>/ chair</small></span></button>`).join("")}</div>
+      <div class="rates mono"><span>30 min $50</span><span>1 hr $75</span><span>2 hrs $150</span></div>`;
+  }
+  if(S.key==="time"){
+    const len = bookingLen(), today = draft.date===ymd(new Date()), nm = nowMin();
+    const opts = [{pkg:"full",min:FULL_LEN}, ...DURATIONS.map(m=>({pkg:"time",min:m}))];
+    const fits = (m,o) => m+o.min<=CLOSE && chairsLeft(draft.date,draft.beach,m,o.min)>=1;
+    const all = [];
+    for(let m=OPEN; m+30<=CLOSE; m+=30){
+      let why=null, left=0, alts=[];
+      if(today && m < nm+30) why = "Time has passed";
+      else {
+        if(m+len > CLOSE) why = draft.pkg==="full" ? "Full day needs arrival by 1 PM" : "Your "+durLabel(len)+" stay runs past 6 PM";
+        else { left = chairsLeft(draft.date, draft.beach, m, len); if(left<1) why = "Sold out for "+(draft.pkg==="full"?"a full day":durLabel(len)); }
+        if(why) alts = opts.filter(o => !(o.pkg===draft.pkg && o.min===len) && fits(m,o) && (o.pkg==="time" || draft.pkg!=="full"));
+      }
+      all.push({m, why, left, alts});
+    }
+    const avail = all.filter(x=>!x.why).length, altCount = all.filter(x=>x.why&&x.alts.length).length;
+    const slot = x => {
+      if(!x.why) return `<button type="button" class="slot" data-t="${toT(x.m)}" aria-pressed="${draft.start===toT(x.m)}"><span class="st">${fmtTime(x.m)}</span><span class="sub ${x.left<=2?"few":""}">${x.left<=2?"Only "+x.left+" chair"+(x.left>1?"s":"")+" left":x.left+" chairs open"}</span></button>`;
+      if(x.alts.length) return `<div class="slot alt"><span class="st">${fmtTime(x.m)}</span><span class="sub">${x.why}. Stay instead:</span>
+        <div class="altchips">${x.alts.map(o=>`<button type="button" data-alt="${toT(x.m)}|${o.pkg}|${o.min}">${o.pkg==="full"?"Full day":durLabel(o.min)} <span class="mono">${fmtTime(x.m)}–${o.pkg==="full"?"6 PM":fmtTime(x.m+o.min)} · ${money(chairRate(o.pkg,o.min))}</span></button>`).join("")}</div></div>`;
+      return `<button type="button" class="slot" disabled><span class="st">${fmtTime(x.m)}</span><span class="sub">${x.why}</span></button>`;
+    };
+    body = `<div class="avsum"><span><b>${avail}</b> of ${all.length} times fit your ${draft.pkg==="full"?"full day":durLabel(len)} stay</span><span class="muted" style="font-size:14px">${ALL_BEACHES.find(b=>b.id===draft.beach).name} · ${fmtShort(draft.date)}</span></div>
+      <div class="slots">${all.map(slot).join("")}</div>
+      <div class="avlegend"><span><i></i>Fits your stay</span><span><i style="border-color:var(--sun)"></i>Few chairs left</span><span><i style="background:var(--soft)"></i>Doesn't fit${altCount?", shorter stays shown":""}</span></div>
+      <p class="muted" style="font-size:14px;margin-top:14px">Want a different length for every time? <button class="linkbtn" type="button" data-jump="2">Change your stay</button></p>`;
+  }
+  if(S.key==="chairs"){
+    body = `<div class="counter"><div><h3 style="font-size:28px">Beach chairs</h3><span class="muted">${money(chairRate(draft.pkg,draft.minutes))} each · ${chairsLeft(draft.date,draft.beach,toMin(draft.start),bookingLen())} open at ${fmtTime(toMin(draft.start))}</span>
+      <div class="includes"><span class="inc">Chair</span><span class="inc">Umbrella</span><span class="inc">Towel</span></div></div>
+      <div class="stepper"><button type="button" data-c="-1" aria-label="Fewer chairs">−</button><output id="o-chairs">${draft.chairs}</output><button type="button" data-c="1" aria-label="More chairs">+</button></div></div>
+      <div class="next-row"><span class="running">Total <b id="run">${money(draftTotal())}</b></span><button class="btn" type="button" id="next">Continue</button></div>`;
+  }
+  if(S.key==="review"){
+    const b = ALL_BEACHES.find(x=>x.id===draft.beach), t = draftTotal(), n = 1 + draft.split.length;
+    const L = (k,v,i) => `<div class="line"><span class="muted">${k}</span><span>${v}${i!=null?`<button type="button" data-jump="${i}">Change</button>`:""}</span></div>`;
+    body = `<div class="review">
+      ${L("Date", fmtDate(draft.date), 0)}
+      ${L("Beach", b.name, 1)}
+      ${L("Package", draft.pkg==="full"?"Full day":durLabel(draft.minutes)+" · "+money(chairRate(draft.pkg,draft.minutes))+" per chair", 2)}
+      ${L("Time", fmtTime(toMin(draft.start))+" – "+(draft.pkg==="full"?"6 PM":fmtTime(toMin(draft.start)+draft.minutes)), 3)}
+      ${L("Chairs", draft.chairs+" · each with umbrella &amp; towel", 4)}
+      <div class="line tot"><span class="label">Total</span><strong>${money(t)}</strong></div>
+    </div>
+    <div class="splitmini">
+      <label class="toggle"><input type="checkbox" id="split-on" ${draft.splitOn?"checked":""}> Split the total with friends</label>
+      ${draft.splitOn?`<div class="plist">${[{name:me().name+" (you)",me:true}, ...draft.split].map((p,i)=>`<div class="person"><span class="grow">${esc(p.name)}</span><span class="mono">${money(t/n)}</span>${p.me?"":`<button class="x" type="button" data-rm="${i-1}" aria-label="Remove ${esc(p.name)}">×</button>`}</div>`).join("")}</div>
+      <div class="jrow"><input id="sp-name" placeholder="Friend's name" aria-label="Friend's name" style="font-family:var(--body);letter-spacing:0;text-transform:none"><button class="btn small" id="sp-add" type="button">Add</button></div>
+      <span class="muted" style="font-size:13px">${n>1?"Your share is "+money(t/n)+". ":""}Friends can also join later with your reservation code.</span>`:""}
+    </div>
+    <p class="muted" style="font-size:14px">Next you'll pay by card through Stripe's secure checkout. Your chairs are held for 30 minutes while you pay. A confirmation email goes to ${esc(me().email)}.</p>
+    <button class="btn" type="button" id="confirm" style="width:100%">Continue to payment · ${money(n>1?t/n:t)}${n>1?" your share":""}</button>`;
+  }
+
+  $("#wiz").innerHTML = `
+    <div class="wiz-top"><button class="back" type="button" id="back" ${step===0?"disabled":""}>← Back</button>
+      <div class="prog"><i style="width:${(step+1)/STEPS.length*100}%"></i></div><span class="wiz-count">${step+1} / ${STEPS.length}</span></div>
+    <nav class="stepnav" aria-label="Booking steps">${["Date","Beach","Stay","Time","Chairs","Review"].map((n,i)=>`${i?"<span>/</span>":""}<button type="button" class="${i<step?"done":i===step?"cur":""}" ${i<step?`data-jump="${i}"`:"disabled"}>${n}</button>`).join("")}</nav>
+    <div class="pane">
+      <h1 class="q">${S.q}</h1>${S.sub?`<p class="qsub">${S.sub}</p>`:`<div style="height:18px"></div>`}
+      ${body}
+    </div>`;
+  wireWiz();
+}
+
+function wireWiz(){
+  const w = $("#wiz");
+  $("#back").onclick = () => go(step-1);
+  const so = $("#split-on"); if(so) so.onchange = () => { draft.splitOn = so.checked; if(!so.checked) draft.split = []; renderWiz(); if(so.checked) setTimeout(()=>$("#sp-name")&&$("#sp-name").focus(),50); };
+  w.querySelectorAll("[data-jump]").forEach(b => b.onclick = () => go(+b.dataset.jump));
+  const wp=$("#wc-prev"), wn=$("#wc-next");
+  if(wp) wp.onclick = () => { wcal = new Date(wcal.getFullYear(), wcal.getMonth()-1, 1); renderWiz(); };
+  if(wn) wn.onclick = () => { wcal = new Date(wcal.getFullYear(), wcal.getMonth()+1, 1); renderWiz(); };
+  const clearTime = () => { draft.start=null; };
+  const fitChairs = () => { const l=chairsLeft(draft.date,draft.beach,toMin(draft.start),bookingLen()); draft.chairs=Math.max(1,Math.min(draft.chairs,l)); };
+  w.querySelectorAll("[data-date]").forEach(b => b.onclick = () => { if(draft.date!==b.dataset.date){ draft.date=b.dataset.date; clearTime(); } next(); });
+  w.querySelectorAll("[data-beach]").forEach(b => b.onclick = () => { if(draft.beach!==b.dataset.beach){ draft.beach=b.dataset.beach; clearTime(); } next(); });
+  w.querySelectorAll("[data-pkg]").forEach(b => b.onclick = () => { if(draft.pkg!=="full"){ draft.pkg="full"; draft.minutes=FULL_LEN; clearTime(); } next(); });
+  w.querySelectorAll("[data-min]").forEach(b => b.onclick = () => { const m=+b.dataset.min; if(draft.pkg!=="time"||draft.minutes!==m){ draft.pkg="time"; draft.minutes=m; clearTime(); } next(); });
+  w.querySelectorAll("[data-t]").forEach(b => b.onclick = () => { draft.start=b.dataset.t; fitChairs(); next(); });
+  w.querySelectorAll("[data-alt]").forEach(b => b.onclick = () => { const [t,pkg,min]=b.dataset.alt.split("|"); draft.start=t; draft.pkg=pkg; draft.minutes=+min; fitChairs(); toast("Stay changed to "+(pkg==="full"?"full day":durLabel(+min))); next(); });
+  w.querySelectorAll("[data-c]").forEach(b => b.onclick = () => { draft.chairsSet=true; draft.chairs=Math.max(1,Math.min(chairsLeft(draft.date,draft.beach,toMin(draft.start),bookingLen()),draft.chairs + +b.dataset.c)); renderWiz(); });
+  w.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => { draft.split.splice(+b.dataset.rm,1); renderWiz(); });
+  const add = $("#sp-add");
+  if(add){
+    const doAdd = () => { const n=$("#sp-name").value.trim(); if(!n){ $("#sp-name").focus(); return; } draft.split.push({name:n,email:"",paid:false}); renderWiz(); $("#sp-name").focus(); };
+    add.onclick = doAdd;
+    $("#sp-name").addEventListener("keydown", e => { if(e.key==="Enter"){ e.preventDefault(); doAdd(); } });
+  }
+  const nx = $("#next"); if(nx) nx.onclick = next;
+  const cf = $("#confirm"); if(cf) cf.onclick = confirmBooking;
+}
+
+async function confirmBooking(){
+  const btn = $("#confirm"); if(btn){ btn.disabled = true; btn.textContent = "Reserving…"; }
+  const bk = { id:uid(), code:code(), email:me().email, guest:me().name, beach:draft.beach, pkg:draft.pkg, minutes:bookingLen(), chairs:draft.chairs, date:draft.date, start:draft.start,
+    deliveries:[], created:Date.now(), split: draft.split.length ? [{name:me().name,email:me().email,paid:true,me:true}, ...draft.split] : [] };
+  try{ await commitNew(bk); }
+  catch(e){
+    if(e && e.message==="full"){ toast("Those chairs just filled up. Pick another time."); draft.start=null; go(3); }
+    else { toast(e && e.message==="busy" ? "Lots of people are booking right now. Try again in a moment." : "Couldn't save your reservation. Try again."); renderWiz(); }
+    return;
+  }
+  renderConfirm(bk); resetDraft(); show("confirm");
+}
+
+function total(b){ if(b.joined) return b.jTotal||0; return chairRate(b.pkg,b.minutes)*b.chairs + (b.deliveries||[]).reduce((s,d)=>s+d.towels*TOWEL+d.waters*WATER,0); }
+
+function renderConfirm(bk){
+  const beach = ALL_BEACHES.find(x=>x.id===bk.beach), t = total(bk);
+  $("#v-confirm").innerHTML = `<div class="confirm">
+    <div><div class="label">Reservation confirmed</div><h1>See you on the sand.</h1></div>
+    <div class="email">
+      <div class="email-body">
+        <span class="logo md" role="img" aria-label="PK Beach"></span>
+        <p style="margin:0">Hi ${esc(me().name.split(" ")[0])}, your chairs are reserved. You're paid and all set. Show this code to the PK Beach attendant when you arrive. We've emailed you a copy, and it's always in My trips.</p>
+        <div class="ticket">
+          <div style="grid-column:1/-1"><span class="label">Confirmation code</span><span class="code">${bk.code}</span></div>
+          <div><span class="label">Beach</span>${beach.name}</div>
+          <div><span class="label">Date</span>${fmtShort(bk.date)}</div>
+          <div><span class="label">Time</span>${fmtTime(toMin(bk.start))} – ${bk.pkg==="full"?"6 PM":fmtTime(endMin(bk))}</div>
+          <div><span class="label">Package</span>${bk.pkg==="full"?"Full day":durLabel(bk.minutes)}</div>
+          <div><span class="label">Chairs</span>${bk.chairs} · umbrella &amp; towel each</div>
+          <div><span class="label">Total</span><span class="mono">${money(t)}</span></div>
+          ${bk.split.length?`<div><span class="label">Split ${bk.split.length} ways</span><span class="mono">${money(t/bk.split.length)} each</span></div>`:""}
+        </div>
+        <p style="margin:0">Want extra towels or water? Order them from My trips and an attendant brings them to your chair.</p>
+      </div>
+    </div>
+    <div class="acts"><button class="btn" type="button" data-go="account">Go to My trips</button><button class="btn ghost" type="button" data-go="calendar">View calendar</button><button class="btn ghost" type="button" data-go="book">Book another</button></div>
+  </div>`;
+  $("#v-confirm").querySelectorAll("[data-go]").forEach(b => b.onclick = () => { if(b.dataset.go==="calendar"){ calSel=bk.date; calMonth=parse(bk.date); } show(b.dataset.go); });
+}
+
+/* ====== Booking cards (shared) ====== */
+function sumDeliv(b){ return (b.deliveries||[]).reduce((a,d)=>({t:a.t+d.towels,w:a.w+d.waters}),{t:0,w:0}); }
+function cardHead(b){
+  const beach = ALL_BEACHES.find(x=>x.id===b.beach), dl = sumDeliv(b);
+  return `<div class="bcard-top"><div><div class="label">${fmtShort(b.date)} · ${fmtTime(toMin(b.start))} – ${b.pkg==="full"?"6 PM":fmtTime(endMin(b))}</div><h3>${beach.name}</h3></div>
+    <span class="pill ${b.split.length||b.joined?"gold":""}">${b.joined?"Joined · "+esc(b.hostName)+"'s":b.split.length?"Split "+b.split.length+" ways":b.pkg==="full"?"Full day":durLabel(b.minutes)}</span></div>
+    <div class="bmeta"><span>${b.chairs} chair${b.chairs>1?"s":""}</span>${dl.t?`<span>${dl.t} extra towel${dl.t>1?"s":""}</span>`:""}${dl.w?`<span>${dl.w} water${dl.w>1?"s":""}</span>`:""}<span class="mono">${b.code}</span><span class="mono" style="color:var(--ink)">${money(total(b))}</span>${b.example?`<span>Example</span>`:""}</div>`;
+}
+
+/* ====== Calendar ====== */
+let calMonth = new Date(), calSel = null;
+$("#cal-add").onclick = () => { resetDraft(); show("book"); };
+$("#cal-prev").onclick = () => { calMonth = new Date(calMonth.getFullYear(), calMonth.getMonth()-1, 1); renderCalendar(); };
+$("#cal-next").onclick = () => { calMonth = new Date(calMonth.getFullYear(), calMonth.getMonth()+1, 1); renderCalendar(); };
+function renderCalendar(){
+  const y=calMonth.getFullYear(), mo=calMonth.getMonth();
+  $("#cal-title").textContent = new Date(y,mo,1).toLocaleDateString("en-US",{month:"long",year:"numeric"});
+  const booked = new Set(myBookings().map(b=>b.date)), today = ymd(new Date());
+  let html = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].map(d=>`<div class="wd">${d}</div>`).join("");
+  const first = new Date(y,mo,1).getDay(), days = new Date(y,mo+1,0).getDate();
+  for(let i=0;i<first;i++) html += `<div></div>`;
+  for(let d=1; d<=days; d++){
+    const dt=new Date(y,mo,d), s=ymd(dt), open=isOpenDay(dt) && (s>=today || booked.has(s));
+    const cls = ["day", open?"open":"closed", s===today?"today":"", booked.has(s)?"has":"", calSel===s?"sel":""].join(" ");
+    html += `<button class="${cls}" type="button" data-d="${s}" ${open?"":"disabled"} aria-label="${fmtDate(s)}${booked.has(s)?", booked":""}${open?"":", closed"}">${d}</button>`;
+  }
+  $("#month").innerHTML = html;
+  const bookable = new Set(openDates());
+  $("#month").querySelectorAll(".day.open").forEach(b => b.onclick = () => {
+    const d = b.dataset.d;
+    calSel = calSel===d ? null : d; renderCalendar();
+    if(calSel && innerWidth<=860) $("#list-title").scrollIntoView({behavior:"smooth",block:"start"});
+  });
+  const all = myBookings().slice().sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
+  const list = calSel ? all.filter(b=>b.date===calSel) : all.filter(b=>b.date>=today);
+  $("#list-title").textContent = calSel ? fmtDate(calSel) : "Upcoming";
+  if(!list.length && calSel && bookable.has(calSel)){
+    const d = parse(calSel);
+    $("#blist").innerHTML = `<div class="ask">
+      <div class="label">${d.toLocaleDateString("en-US",{weekday:"long"})}</div>
+      <h3>Add a reservation for ${d.toLocaleDateString("en-US",{month:"long",day:"numeric"})}?</h3>
+      <p class="muted" style="margin:0">Open 9 AM to 6 PM. Next you'll choose a beach, how long you'll stay and your time.</p>
+      <div class="acts"><button class="btn" type="button" id="ask-yes">Add reservation</button><button class="btn ghost" type="button" id="ask-no">Not now</button></div></div>`;
+    $("#ask-yes").onclick = () => startBooking(calSel);
+    $("#ask-no").onclick = () => { calSel = null; renderCalendar(); };
+    return;
+  }
+  if(!list.length){
+    $("#blist").innerHTML = `<div class="empty">${calSel?"No start times are left on this day. Pick another open day.":"No upcoming reservations yet. Tap any open Friday, Saturday or Sunday, or use Add a reservation."}</div>`;
+    return;
+  }
+  $("#blist").innerHTML = list.map(b => `<article class="bcard">${cardHead(b)}<div><button class="btn ghost small" type="button" data-open="${b.id}">See details</button></div></article>`).join("");
+  if(calSel && bookable.has(calSel)) $("#blist").insertAdjacentHTML("beforeend", `<button class="btn" type="button" id="cal-book">Reserve more for ${fmtShort(calSel)}</button>`);
+  const cb = $("#cal-book"); if(cb) cb.onclick = () => startBooking(calSel);
+  $("#blist").querySelectorAll("[data-open]").forEach(t => t.onclick = () => openResv(t.dataset.open));
+}
+
+/* ====== Account ====== */
+function renderAccount(){
+  const u = me(), today = ymd(new Date()), all = myBookings();
+  const hr = new Date().getHours(); $("#home-greet").textContent = (hr<12?"Good morning":hr<17?"Good afternoon":"Good evening")+", "+u.name.split(" ")[0];
+  const up = all.filter(b=>b.date>=today).sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
+  const past = all.filter(b=>b.date<today).sort((a,b)=>(b.date+b.start).localeCompare(a.date+a.start));
+  const tile = (b,i,isUp) => { const d=parse(b.date), beach=ALL_BEACHES.find(x=>x.id===b.beach);
+    return `<button type="button" class="tile ${isUp&&i===0?"next":""}" data-open="${b.id}" aria-label="${beach.name}, ${fmtDate(b.date)}">
+      <span class="dw">${isUp&&i===0?"Next · ":""}${d.toLocaleDateString("en-US",{weekday:"short",month:"short"})}</span>
+      <span class="dd">${d.getDate()}</span>
+      <span class="tb">${beach.name}<span>${fmtTime(toMin(b.start))} · ${b.chairs} chair${b.chairs>1?"s":""}</span></span></button>`; };
+  $("#tiles-up").innerHTML = up.map((b,i)=>tile(b,i,true)).join("") + `<button type="button" class="tile add" id="new-resv"><b>+</b>New reservation</button>`;
+  $("#past-wrap").hidden = !past.length;
+  $("#tiles-past").innerHTML = past.map((b,i)=>tile(b,i,false)).join("");
+  document.querySelectorAll("[data-open]").forEach(t => t.onclick = () => openResv(t.dataset.open));
+  $("#new-resv").onclick = () => { resetDraft(); show("book"); };
+  $("#profile").innerHTML = `<span class="avatar">${initials(u.name)}</span><div class="who"><h3>${esc(u.name)}</h3><div class="muted" style="font-size:14px;overflow-wrap:anywhere">${esc(u.email)} · ${up.length} upcoming</div></div><button class="btn ghost small" type="button" id="logout">Log out</button>`;
+  $("#logout").onclick = logout;
+}
+
+let resvId = null, openDeliv = {towels:0, waters:0};
+function openResv(id){ resvId = id; openDeliv = {towels:0, waters:0}; show("resv"); }
+function renderResv(){
+  const b = myBookings().find(x=>x.id===resvId); if(!b){ show("account"); return; }
+  const beach = ALL_BEACHES.find(x=>x.id===b.beach), isUp = b.date >= ymd(new Date()), dl = sumDeliv(b), t = total(b);
+  const n = b.joined ? b.people : b.split.length;
+  const log = (b.deliveries||[]).map(d=>[d.towels?d.towels+" towel"+(d.towels>1?"s":""):"", d.waters?d.waters+" water"+(d.waters>1?"s":""):""].filter(Boolean).join(" + ")+" · "+new Date(d.at).toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"}));
+  $("#v-resv").innerHTML = `<div class="rd">
+    <div><button class="linkbtn" type="button" id="rd-back">← Home</button></div>
+    <div class="rd-top"><div><div class="label">${fmtDate(b.date)}</div><h1>${beach.name}</h1></div><span class="pill ${n>1||b.joined?"gold":""}">${b.joined?"Joined":isUp?(n?"Split "+n+" ways":"Confirmed"):"Completed"}</span></div>
+    <div class="dgrid">
+      <div><span class="label">Confirmation</span><b class="mono">${b.code}</b></div>
+      <div><span class="label">Time</span><b>${fmtTime(toMin(b.start))} – ${b.pkg==="full"?"6 PM":fmtTime(endMin(b))}</b></div>
+      <div><span class="label">Package</span><b>${b.pkg==="full"?"Full day":durLabel(b.minutes)}</b></div>
+      <div><span class="label">Chairs</span><b>${b.chairs} · ${money(chairRate(b.pkg,b.minutes))} each</b></div>
+      <div><span class="label">Each chair has</span><b>Umbrella &amp; towel</b></div>
+      <div><span class="label">Extras delivered</span><b>${dl.t||dl.w ? [dl.t?dl.t+" towel"+(dl.t>1?"s":""):"",dl.w?dl.w+" water"+(dl.w>1?"s":""):""].filter(Boolean).join(", ") : "None yet"}</b></div>
+      <div><span class="label">Split</span><b>${b.joined?"Hosted by "+esc(b.hostName)+" · "+n+" people":n?n+" people · "+money(t/n)+" each":"Just you"}</b></div>
+      ${b.joined?`<div><span class="label">Your share</span><b class="mono">${money(t/Math.max(1,n))}</b></div>`:""}
+      <div><span class="label">Total</span><b class="mono">${money(t)}</b></div>
+      <div><span class="label">Booked</span><b>${new Date(b.created).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</b></div>
+    </div>
+    ${b.joined&&isUp?`<p class="muted" style="margin:0">You joined this reservation with code ${b.code}. ${esc(b.hostName)} manages the chairs and orders towels and water to the group's chairs.</p>`:""}
+    ${isUp&&!b.joined?`<section class="order" aria-label="Order to your chair">
+      <div><div class="label">At the beach?</div><h2>Order to your chair</h2><p class="muted" style="margin:4px 0 0">An attendant brings it right to your chair.</p></div>
+      <div class="orow"><span><b style="font-weight:500">Extra towel</b> <span class="mono muted">$10</span></span><div class="stepper"><button type="button" data-od="towels" data-d="-1" aria-label="Fewer towels">−</button><output>${openDeliv.towels}</output><button type="button" data-od="towels" data-d="1" aria-label="More towels">+</button></div></div>
+      <div class="orow"><span><b style="font-weight:500">Bottled water</b> <span class="mono muted">$5</span></span><div class="stepper"><button type="button" data-od="waters" data-d="-1" aria-label="Fewer waters">−</button><output>${openDeliv.waters}</output><button type="button" data-od="waters" data-d="1" aria-label="More waters">+</button></div></div>
+      <button class="btn" type="button" id="send-deliv" ${openDeliv.towels+openDeliv.waters?"":"disabled"}>${openDeliv.towels+openDeliv.waters?"Send to my chair · "+money(openDeliv.towels*TOWEL+openDeliv.waters*WATER):"Choose towels or water"}</button>
+      ${log.length?`<div class="dlog">Earlier orders: ${log.join(" · ")}</div>`:""}
+    </section>
+    <div class="acts"><button class="btn ghost" type="button" id="rd-split">${n?"Manage split":"Split this reservation"}</button></div>`:""}
+  </div>`;
+  $("#rd-back").onclick = () => show("account");
+  const sp = $("#rd-split"); if(sp) sp.onclick = () => { splitSel=b.id; show("split"); };
+  document.querySelectorAll("[data-od]").forEach(x => x.onclick = () => { const k=x.dataset.od; openDeliv[k]=Math.max(0,Math.min(40,openDeliv[k] + +x.dataset.d)); renderResv(); });
+  const sd = $("#send-deliv");
+  if(sd) sd.onclick = () => { b.deliveries = [...(b.deliveries||[]), {towels:openDeliv.towels,waters:openDeliv.waters,at:Date.now()}]; persist(b); openDeliv={towels:0,waters:0}; renderResv(); toast("On its way. An attendant will bring it to your chair."); };
+}
+
+/* ====== Split ====== */
+let splitSel = null, joinFound = null;
+const normCode = v => { const c = v.toUpperCase().replace(/[^A-Z0-9]/g,""); return c ? "PK-" + c.replace(/^PK/,"") : ""; };
+function joinBox(){
+  return `<div class="joinbox">
+    <div class="label">Have a code from a friend?</div>
+    <div class="jrow"><input id="join-code" placeholder="PK-XXXXXX" autocomplete="off" aria-label="Reservation code"><button class="btn small" type="button" id="join-find">Find</button></div>
+    <div id="join-out">${joinFound?joinPreview(joinFound):""}</div>
+  </div>`;
+}
+function joinPreview(d){
+  if(d.error) return `<p class="err" style="margin:6px 0 0">${d.error}</p>`;
+  const beach = ALL_BEACHES.find(x=>x.id===d.beach), n = (d.people||1) + 1;
+  return `<div class="jcard">
+    <div class="label">${esc(d.hostName||"A friend")}'s reservation</div>
+    <h3>${beach?beach.name:"PK Beach"}</h3>
+    <div class="bmeta"><span>${fmtShort(d.date)}</span><span>${fmtTime(toMin(d.start))} – ${d.pkg==="full"?"6 PM":fmtTime(toMin(d.start)+d.minutes)}</span><span>${d.chairs} chairs</span><span class="mono" style="color:var(--ink)">${money(d.total)} total</span></div>
+    <p class="muted" style="margin:0;font-size:14px">With you it's ${n} people, about ${money(d.total/n)} each.</p>
+    <button class="btn small" type="button" id="join-go">Join reservation</button></div>`;
+}
+async function findJoin(){
+  const code = normCode($("#join-code").value);
+  if(!code){ $("#join-code").focus(); return; }
+  if(!DB){ joinFound = { error:"Joining by code works once the app is running live." }; renderSplit(); return; }
+  try{
+    const snap = await DB.doc("joins/"+code).get();
+    if(!snap.exists){ joinFound = { error:"No reservation has that code. Check it and try again." }; }
+    else {
+      const d = snap.data();
+      if(d.host===UID && myDoc.bookings && myDoc.bookings[d.bookingId] && myDoc.bookings[d.bookingId].email===mem.session) joinFound = { error:"That's your own reservation." };
+      else if(myDoc.joined && myDoc.joined[code] && myDoc.joined[code].email===mem.session) joinFound = { error:"You've already joined this one. It's in your list." };
+      else if(d.date < ymd(new Date())) joinFound = { error:"That reservation has already happened." };
+      else joinFound = { ...d };
+    }
+  }catch(e){ joinFound = { error:"Couldn't look up that code. Try again." }; }
+  renderSplit();
+}
+async function doJoin(){
+  const d = joinFound, code = d.code, btn = $("#join-go");
+  if(btn){ btn.disabled = true; btn.textContent = "Joining…"; }
+  try{
+    const ref = DB.doc("joins/"+code), cur = await ref.get();
+    const members = cur.exists ? [...(cur.data().members||[])] : [];
+    const meName = me().name.split(" ")[0] || me().name;
+    if(!members.some(m => m.uid===UID && m.name===meName)) members.push({ uid:UID, name:meName });
+    await ref.update({ members });
+    myDoc.joined = { ...(myDoc.joined||{}), [code]: { code, email:mem.session, at:Date.now(), snap:d } };
+    live.joins[code] = { ...d, members };
+    await writeMine(); syncJoinedSubs();
+    joinFound = null; splitSel = "j_"+code; toast("You joined "+(d.hostName||"your friend")+"'s reservation"); renderSplit();
+  }catch(e){ toast("Couldn't join. Try again."); if(btn){ btn.disabled=false; btn.textContent="Join reservation"; } }
+}
+function wireJoin(){
+  $("#join-find").onclick = findJoin;
+  $("#join-code").addEventListener("keydown", e => { if(e.key==="Enter"){ e.preventDefault(); findJoin(); } });
+  const g = $("#join-go"); if(g) g.onclick = doJoin;
+}
+
+function renderSplit(){
+  const today = ymd(new Date());
+  const list = myBookings().filter(b=>b.date>=today).sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
+  if(!list.length){
+    $("#split-pick").innerHTML = joinBox() + `<div class="empty">No upcoming reservations to split.<br><button class="btn small" style="margin-top:12px" type="button" id="sp-empty">Reserve chairs</button></div>`;
+    $("#sp-empty").onclick = () => { resetDraft(); show("book"); }; $("#split-detail").innerHTML=""; wireJoin(); return;
+  }
+  if(!splitSel || !list.find(b=>b.id===splitSel)) splitSel = (list.find(b=>b.split.length)||list[0]).id;
+  $("#split-pick").innerHTML = joinBox() + `<div class="label" style="margin-top:8px">Your reservations</div>` + list.map(b => `<button type="button" data-pick="${b.id}" class="${b.id===splitSel?"sel":""}"><span><strong style="font-weight:500">${ALL_BEACHES.find(x=>x.id===b.beach).name}</strong><br><span style="font-size:14px;opacity:.7">${fmtShort(b.date)} · ${b.joined?"joined, "+esc(b.hostName)+"'s":b.chairs+" chairs"}</span></span><span class="mono">${money(total(b))}</span></button>`).join("");
+  $("#split-pick").querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { splitSel=b.dataset.pick; renderSplit(); });
+  wireJoin();
+
+  const b = list.find(x=>x.id===splitSel), beach = ALL_BEACHES.find(x=>x.id===b.beach);
+
+  if(b.joined){
+    const n = Math.max(1,b.people), share = b.jTotal/n;
+    $("#split-detail").innerHTML = `<div class="bcard">
+      <div class="bcard-top"><div><div class="label">${fmtDate(b.date)}</div><h3 style="font-size:30px">${beach.name}</h3></div><span class="pill gold">Joined</span></div>
+      <div class="ticket" style="margin:6px 0">
+        <div><span class="label">Combined total</span><span class="mono" style="font-size:20px">${money(b.jTotal)}</span></div>
+        <div><span class="label">Your share</span><span class="mono" style="font-size:20px">${money(share)}</span></div>
+      </div>
+      <div class="plist" style="margin-top:0">
+        <div class="person"><span class="avatar" style="width:30px;height:30px;font-size:12px">${esc((b.hostName||"H")[0].toUpperCase())}</span><span class="grow">${esc(b.hostName)} <span class="muted" style="font-size:13px">· host</span></span></div>
+        ${b.members.map(m=>`<div class="person"><span class="avatar" style="width:30px;height:30px;font-size:12px">${esc((m.name||"?")[0].toUpperCase())}</span><span class="grow">${esc(m.name)}${m.uid===UID&&m.name===(me().name.split(" ")[0]||me().name)?" (you)":""}</span></div>`).join("")}
+      </div>
+      <p class="muted" style="font-size:13px;margin:0">${esc(b.hostName)} manages this reservation and marks who has paid. Code ${b.code}.</p>
+    </div>`;
+    return;
+  }
+
+  if(DB && !b.example) syncJoinDoc(b);
+  const people = b.split.length ? b.split : [{name:me().name,email:me().email,paid:true,me:true}];
+  const t = total(b), n = people.length, share = t/n, paid = people.filter(p=>p.paid).length;
+  $("#split-detail").innerHTML = `<div class="bcard">
+    <div class="bcard-top"><div><div class="label">${fmtDate(b.date)}</div><h3 style="font-size:30px">${beach.name}</h3></div><span class="pill gold">${n} ${n>1?"people":"person"}</span></div>
+    <div class="share-box" style="margin-top:0;display:grid;gap:8px">
+      <span class="label">Friends join with this code</span>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span class="code" style="font-size:26px">${b.code}</span><button class="btn small" id="copy-inv" type="button" style="margin-left:auto">Copy invite</button></div>
+      <span class="muted" style="font-size:13px">They enter it under Combine reservation and are added to this reservation automatically.</span>
+    </div>
+    <div class="ticket" style="margin:6px 0">
+      <div><span class="label">Combined total</span><span class="mono" style="font-size:20px">${money(t)}</span></div>
+      <div><span class="label">Each person</span><span class="mono" style="font-size:20px">${money(share)}</span></div>
+      <div style="grid-column:1/-1"><span class="label">${paid} of ${n} paid · ${money(share*paid)} collected</span><div class="bar"><i style="width:${paid/n*100}%"></i></div></div>
+    </div>
+    <div class="plist" style="margin-top:0">${people.map((p,i)=>`<div class="person"><span class="avatar" style="width:30px;height:30px;font-size:12px">${esc(p.name[0].toUpperCase())}</span>
+      <span class="grow">${esc(p.name)}${p.me?" (you)":""}${p.joined?` <span class="muted" style="font-size:13px">· joined with code</span>`:""}</span><span class="mono">${money(share)}</span>
+      <label class="toggle" style="font-size:13px"><input type="checkbox" data-paid="${i}" ${p.paid?"checked":""}> Paid</label>
+      ${p.me?"":`<button class="x" type="button" data-rmp="${i}" aria-label="Remove ${esc(p.name)}">×</button>`}</div>`).join("")}</div>
+    <div class="addp"><input id="sp2-name" placeholder="Or add a name" aria-label="Friend's name"><input id="sp2-email" type="email" placeholder="Email (optional)" aria-label="Friend's email"><button class="btn ghost small" id="sp2-add" type="button">Add person</button></div>
+    <p class="muted" style="font-size:13px;margin:0" id="inv-text">Join my PK Beach reservation at ${beach.name} on ${fmtShort(b.date)}, ${fmtTime(toMin(b.start))}. Open PK Beach, tap Combine reservation, and enter code ${b.code}.</p>
+  </div>`;
+  const ensure = () => { if(!b.split.length) b.split = people; };
+  document.querySelectorAll("[data-paid]").forEach(c => c.onchange = () => { ensure(); b.split[+c.dataset.paid].paid=c.checked; persist(b); renderSplit(); });
+  document.querySelectorAll("[data-rmp]").forEach(x => x.onclick = async () => {
+    const gone = b.split[+x.dataset.rmp];
+    b.split.splice(+x.dataset.rmp,1); if(b.split.length===1) b.split=[]; persist(b); renderSplit();
+    if(gone && gone.uid && DB){ try{ const ref=DB.doc("joins/"+b.code), cur=await ref.get(); if(cur.exists) await ref.update({ members:(cur.data().members||[]).filter(m => !(m.uid===gone.uid && m.name===gone.name)) }); }catch(e){} }
+  });
+  const add = () => { const nm=$("#sp2-name").value.trim(); if(!nm){ $("#sp2-name").focus(); return; } ensure(); b.split.push({name:nm,email:$("#sp2-email").value.trim(),paid:false}); persist(b); renderSplit(); $("#sp2-name").focus(); };
+  $("#sp2-add").onclick = add;
+  $("#sp2-name").addEventListener("keydown", e => { if(e.key==="Enter"){ e.preventDefault(); add(); } });
+  $("#copy-inv").onclick = () => {
+    const sel = () => { const r=document.createRange(); r.selectNodeContents($("#inv-text")); const s=getSelection(); s.removeAllRanges(); s.addRange(r); toast("Invite selected. Copy it to share."); };
+    try{ navigator.clipboard.writeText($("#inv-text").textContent).then(()=>toast("Invite copied"), sel); }catch(e){ sel(); }
+  };
+}
+
+let tt;
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove("show"),2600); }
+
+/* ====== Back office ======
+   Opens in demo mode with example reservations for anyone. The owner and
+   editors can switch to live data. */
+let stDate = null, stBeach = "all", stMode = "demo", demo = null;
+function buildDemo(){
+  const firsts = ["Ava","Liam","Sofia","Noah","Mia","Ethan","Isla","Lucas","Chloe","Mason","Grace","Leo","Zoe","Owen","Ruby","Jack","Nora","Eli"];
+  const lasts = ["Hart","Bennett","Reyes","Cole","Park","Vance","Shaw","Ellis","Moreau","Quinn","Hale","Brooks"];
+  const days = openDates().slice(0,8), out = [], slots = {};
+  const plans = [[600,"full",300,3],[660,"time",120,2],[780,"time",60,1],[900,"time",150,2],[960,"time",30,1],[720,"time",180,2],[570,"full",300,2],[840,"time",120,1]];
+  let k = 0;
+  const pick = (arr, i) => arr[i % arr.length];
+  days.forEach((d, di) => BEACHES.forEach((bc, bi) => {
+    const count = 2 + ((di*3 + bi*5) % 4);
+    for(let j=0; j<count; j++){
+      const [st, pkg, min, chairs] = pick(plans, di + bi*2 + j*3), key = slotKey(bc.id, d), m = (slots[key] ||= {});
+      const en = pkg==="full" ? CLOSE : st + min;
+      let ok = true; for(let t=st; t<en; t+=30) if((m[t]||0) + chairs > DEFAULT_CAP) ok = false;
+      if(!ok) continue;
+      for(let t=st; t<en; t+=30) m[t] = (m[t]||0) + chairs;
+      const f = pick(firsts, k*7 + 3), l = pick(lasts, k*5 + 1); k++;
+      const split = k % 3 === 0 ? [{name:f,paid:true,me:true},{name:pick(firsts,k+4),paid:true},{name:pick(firsts,k+9),paid:k%2===0}] : [];
+      const deliveries = k % 2 === 0 ? [{ towels:k%4===0?2:1, waters:(k%3)+1, at:Date.now() }] : [];
+      out.push({ id:"demo"+k, code:"PK-DEMO"+String(k).padStart(2,"0"), beach:bc.id, date:d, start:toT(st), pkg, minutes:min, chairs,
+        guest:f+" "+l, email:(f+"."+l).toLowerCase()+"@example.com", deliveries, split, demo:true });
+    }
+  }));
+  return { bookings:out, slots, cap:{}, defaults:{} };
+}
+const sAll = () => stMode==="demo" ? demo.bookings.slice().sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start)) : allBookings();
+const sCustom = (beach,date) => stMode==="demo" ? demo.cap[slotKey(beach,date)] : live.cap[slotKey(beach,date)];
+const sDefaults = () => stMode==="demo" ? demo.defaults : live.defaults;
+function sCap(date, beach){
+  const c = sCustom(beach,date); if(c && typeof c.chairs==="number") return c.chairs;
+  const d = sDefaults(); return typeof d[beach]==="number" ? d[beach] : DEFAULT_CAP;
+}
+const sSlots = (date, beach) => stMode==="demo" ? (demo.slots[slotKey(beach,date)] || {}) : slotCounts(date, beach);
+function allBookings(){
+  const out = [];
+  for(const [u,d] of Object.entries(live.resv)) for(const b of Object.values((d && d.bookings) || {})) if(b.status!=="cancelled") out.push({ ...b, _uid:u });
+  return out.sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
+}
+function openStaff(){
+  if(!(IS_ADMIN && DB)) return;
+  if(!demo) demo = buildDemo();
+  stMode = "live";
+  $("#auth").hidden = true; $("#app").hidden = true; $("#staff").hidden = false; renderStaff(); window.scrollTo({top:0});
+}
+function closeStaff(){
+  $("#staff").hidden = true; show("home");
+}
+$("#staff-login").onclick = openStaff;
+$("#ownerbtn").onclick = openStaff;
+$("#staff-exit").onclick = closeStaff;
+
+async function saveCap(beach, date, raw){
+  const v = raw.trim();
+  if(stMode==="demo"){
+    if(date==="default"){ if(v==="") delete demo.defaults[beach]; else demo.defaults[beach] = Math.max(0, Math.round(+v)); }
+    else { const key = slotKey(beach,date); if(v==="") delete demo.cap[key]; else demo.cap[key] = { beach, date, chairs:Math.max(0, Math.round(+v)) }; }
+    toast("Updated in the demo. Not saved."); renderStaff(); return;
+  }
+  try{
+    if(date==="default"){
+      const next = { ...live.defaults };
+      if(v==="") delete next[beach]; else next[beach] = Math.max(0, Math.round(+v));
+      await DB.doc("settings/defaults").set(next);
+    } else {
+      const ref = DB.doc("cap/"+slotKey(beach,date));
+      if(v==="") await ref.delete(); else await ref.set({ beach, date, chairs:Math.max(0, Math.round(+v)) });
+    }
+    toast(v==="" ? "Back to the default limit" : "Chair limit saved");
+  }catch(e){ toast("Couldn't save the chair limit. Try again."); }
+}
+
+function renderStaff(){
+  const today = ymd(new Date()), days = openDates();
+  if(stDate===null) stDate = days[0] || "all";
+  const all = sAll(), upcoming = all.filter(b=>b.date>=today);
+  const inDay = stDate==="all" ? upcoming : all.filter(b=>b.date===stDate);
+  const scope = inDay.filter(b => stBeach==="all" || b.beach===stBeach);
+  const chairs = scope.reduce((s,b)=>s+b.chairs,0), rev = scope.reduce((s,b)=>s+total(b),0);
+  const ex = scope.reduce((a,b)=>{ const d=sumDeliv(b); return {t:a.t+d.t, w:a.w+d.w}; }, {t:0,w:0});
+  const bname = id => ALL_BEACHES.find(x=>x.id===id).name;
+
+  let locs = "";
+  if(stDate!=="all"){
+    locs = `<div class="st-h"><h2>Chairs by location</h2><span class="label">${fmtDate(stDate)}</span></div><div class="st-locs">` + BEACHES.map(bc => {
+      const cap = sCap(stDate, bc.id), m = sSlots(stDate, bc.id), custom = sCustom(bc.id,stDate);
+      let peak = 0, cells = "";
+      for(let t=OPEN; t<CLOSE; t+=30){ const n = m[t]||0; peak = Math.max(peak,n); const r = cap ? Math.min(1,n/cap) : (n?1:0);
+        cells += `<i class="${n>=cap&&cap>0?"full":""}" style="background:color-mix(in srgb, var(--ink) ${Math.round(r*85)}%, var(--soft))" title="${fmtTime(t)}: ${n} of ${cap} chairs"></i>`; }
+      const count = inDay.filter(b=>b.beach===bc.id).length;
+      return `<div class="st-loc"><div><h3>${bc.name}</h3><span class="muted" style="font-size:14px">${count} reservation${count===1?"":"s"}</span></div>
+        <div class="peak"><b>${peak}</b> <span class="muted">of ${cap} chairs at the busiest time</span></div>
+        <div><div class="occ" aria-label="Chairs booked each half hour">${cells}</div><div class="occ-axis"><span>9a</span><span>12p</span><span>3p</span><span>6p</span></div></div>
+        <label class="cap"><span class="label">Chairs this day</span><input type="number" min="0" inputmode="numeric" id="cap-${bc.id}" data-cap="${bc.id}" data-date="${stDate}" value="${custom?cap:""}" placeholder="${cap}"><span class="muted" style="font-size:12.5px">${custom?"Custom":"Using default"}</span></label>
+      </div>`; }).join("") + `</div>`;
+  }
+
+  const rows = scope.map(b => { const d = sumDeliv(b), n = b.split ? b.split.length : 0;
+    return `<tr><td>${fmtShort(b.date)}<span class="sm">${fmtTime(toMin(b.start))} – ${b.pkg==="full"?"6 PM":fmtTime(endMin(b))}</span></td>
+      <td>${bname(b.beach)}</td>
+      <td>${esc(b.guest||"Guest")}<span class="sm">${esc(b.email||"")}</span></td>
+      <td>${b.pkg==="full"?"Full day":durLabel(b.minutes)}</td>
+      <td class="num">${b.chairs}</td>
+      <td>${d.t||d.w ? [d.t?d.t+" towel"+(d.t>1?"s":""):"", d.w?d.w+" water"+(d.w>1?"s":""):""].filter(Boolean).join(", ") : "<span class='muted'>—</span>"}</td>
+      <td>${n>1 ? n+" people"+`<span class="sm">${b.split.filter(p=>p.paid).length} paid</span>` : "<span class='muted'>—</span>"}</td>
+      <td class="num">${money(total(b))}</td>
+      <td class="mono" style="font-size:12.5px">${b.code}</td></tr>`; }).join("");
+
+  const limitRows = days.map(dt => `<tr><td>${fmtShort(dt)}</td>${BEACHES.map(bc => { const c = sCustom(bc.id,dt), cap = sCap(dt,bc.id), peak = Math.max(0,...Object.values(sSlots(dt,bc.id)));
+      return `<td><input type="number" min="0" inputmode="numeric" id="lim-${bc.id}-${dt}" data-cap="${bc.id}" data-date="${dt}" value="${c?cap:""}" placeholder="${cap}" aria-label="${bc.name} chairs on ${fmtShort(dt)}"><span class="booked ${peak>cap?"over":""}">${peak} booked</span></td>`; }).join("")}</tr>`).join("");
+
+  $("#staff-main").innerHTML = `
+    <div class="demo-bar"><span><b>${stMode==="demo"?"Demo":"Live data"}</b> ${stMode==="demo"?"These are example reservations. Nothing you change here is saved.":"You're seeing real reservations. Chair limits you change are saved and apply to guests right away."}</span>
+      ${IS_ADMIN&&DB?`<div class="modesw" role="group" aria-label="Data"><button type="button" data-mode="demo" aria-pressed="${stMode==="demo"}">Demo</button><button type="button" data-mode="live" aria-pressed="${stMode==="live"}">Live data</button></div>`:""}</div>
+    <div class="phead"><div><div class="label">${stMode==="demo"?"Back end demo":"Staff only"}</div><h1>Back office</h1></div>
+      <div class="st-days" style="margin:0" role="group" aria-label="Beach">${[["all","All beaches"],...BEACHES.map(b=>[b.id,b.name])].map(([id,n])=>`<button type="button" data-sb="${id}" aria-pressed="${stBeach===id}">${n}</button>`).join("")}</div></div>
+    <div class="st-days" role="group" aria-label="Day">${[["all","All upcoming"],...days.map(d=>[d,fmtShort(d)])].map(([id,n])=>`<button type="button" data-sd="${id}" aria-pressed="${stDate===id}">${n}</button>`).join("")}</div>
+    <div class="st-stats">
+      <div><span class="label">Reservations</span><b>${scope.length}</b></div>
+      <div><span class="label">Chairs booked</span><b>${chairs}</b></div>
+      <div><span class="label">Revenue</span><b>${money(rev)}</b></div>
+      <div><span class="label">Chair-side orders</span><b>${ex.t+ex.w}</b><span class="muted" style="font-size:12.5px">${ex.t} towels · ${ex.w} waters</span></div>
+    </div>
+    ${locs}
+    <div class="st-h"><h2>Reservations</h2><span class="label">${stDate==="all"?"All upcoming":fmtDate(stDate)}${stBeach==="all"?"":" · "+bname(stBeach)}</span></div>
+    ${scope.length ? `<div class="tablewrap"><table class="st"><thead><tr><th>When</th><th>Beach</th><th>Guest</th><th>Stay</th><th style="text-align:right">Chairs</th><th>Extras</th><th>Split</th><th style="text-align:right">Total</th><th>Code</th></tr></thead><tbody>${rows}</tbody></table></div>`
+      : `<div class="empty" style="margin-bottom:32px">No reservations ${stDate==="all"?"coming up":"on this day"} yet. They appear here as guests book.</div>`}
+    <div class="st-h"><h2>Chair limits</h2><span class="label">Guests can only book up to these</span></div>
+    <div class="tablewrap"><table class="limits"><thead><tr><th>Day</th>${BEACHES.map(b=>`<th>${b.name}</th>`).join("")}</tr></thead><tbody>
+      <tr class="def"><td><b style="font-weight:500">Default</b><span class="sm muted" style="display:block;font-size:12px">Every open day</span></td>${BEACHES.map(bc=>`<td><input type="number" min="0" inputmode="numeric" id="def-${bc.id}" data-cap="${bc.id}" data-date="default" value="${typeof sDefaults()[bc.id]==="number"?sDefaults()[bc.id]:""}" placeholder="${DEFAULT_CAP}" aria-label="${bc.name} default chairs"></td>`).join("")}</tr>
+      ${limitRows}</tbody></table></div>
+    <p class="st-note">Each week, set which beaches you're working: put 0 to close a beach that day so guests can't pick it. Leave a day blank to use the default. A number in red means more chairs are already booked than the new limit; those guests keep their chairs.</p>`;
+
+  $("#staff-main").querySelectorAll("[data-sd]").forEach(b => b.onclick = () => { stDate = b.dataset.sd; renderStaff(); });
+  $("#staff-main").querySelectorAll("[data-sb]").forEach(b => b.onclick = () => { stBeach = b.dataset.sb; renderStaff(); });
+  $("#staff-main").querySelectorAll("[data-mode]").forEach(b => b.onclick = () => { stMode = b.dataset.mode; renderStaff(); });
+  $("#staff-main").querySelectorAll("input[data-cap]").forEach(inp => inp.addEventListener("change", () => {
+    if(inp.value!=="" && !(+inp.value>=0)){ toast("Enter a number of chairs, 0 or more."); return; }
+    saveCap(inp.dataset.cap, inp.dataset.date, inp.value);
+  }));
+}
+
+/* ====== Live refresh ====== */
+function refresh(){
+  const ae = document.activeElement;
+  if(ae && ae.tagName==="INPUT") return;
+  if(!$("#staff").hidden){ renderStaff(); return; }
+  if(!$("#app").hidden && ({calendar:1, account:1, resv:1, split:1})[curView]) ({calendar:renderCalendar, split:renderSplit, account:renderAccount, resv:renderResv})[curView]();
+}
+async function connect(){
+  const c = window.claude;
+  if(!c || !c.use){ READY = true; return; }
+  const [db, user] = await Promise.all([c.use("db").catch(()=>null), c.use("user").catch(()=>null)]);
+  const id = user ? await user.id() : null;
+  const canWrite = user ? await user.can("data.write") : null;
+  if(!db || !id || canWrite===false){ READY = true; return; }
+  DB = db; UID = id; IS_ADMIN = user ? await user.canEdit() : false;
+  $("#ownerbtn").hidden = !IS_ADMIN;
+  const fail = () => {};
+  db.doc("settings/defaults").onSnapshot(s => { live.defaults = s.exists ? { ...s.data() } : {}; refresh(); }, fail);
+  db.collection("cap").onSnapshot(q => { const o={}; q.docs.forEach(d=>o[d.id]=d.data()); live.cap=o; refresh(); }, fail);
+  db.collection("slots").onSnapshot(q => { const o={}; q.docs.forEach(d=>o[d.id]=d.data()); live.slots=o; refresh(); }, fail);
+  db.doc("resv/"+UID).onSnapshot(s => { myDoc = s.exists ? structuredClone(s.data()) : { bookings:{} }; if(!myDoc.bookings) myDoc.bookings = {}; syncJoinedSubs(); mergeMembers(); refresh(); }, fail);
+  db.collection("joins").where("host","==",UID).onSnapshot(q => { const o={}; q.docs.forEach(d=>o[d.id]=d.data()); live.hostJoins=o; mergeMembers(); refresh(); }, fail);
+  if(IS_ADMIN){
+    db.collection("resv").onSnapshot(q => { const o={}; q.docs.forEach(d=>o[d.id]=d.data()); live.resv=o; refresh(); }, fail);
+  }
+  READY = true;
+}
+connect();
+
+/* ====== Boot ====== */
+setTimeout(() => { const i=$("#intro"); if(i){ i.classList.add("done"); setTimeout(()=>i.remove(),700); } }, 2300);
+if(!(mem.session && mem.users[mem.session])) mem.session = null;
+setMode("login"); setHeader(); show("home");
+</script>
+
+</body></html>
